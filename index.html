@@ -17,18 +17,39 @@ header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.86);backdrop-filt
 .hero-inner{position:relative;z-index:1;padding:90px 0 100px;max-width:790px}.hero h1{font-size:clamp(4rem,10vw,8.8rem);line-height:.88;margin:26px 0 30px;letter-spacing:-.075em;font-weight:500}.hero h1 span{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-weight:400}.hero p{max-width:540px;color:#bcb5a9;font-size:1.05rem;line-height:1.8}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}.btn.primary{background:var(--gold);color:#111}.btn.primary:hover{background:var(--gold2)}.hero-foot{display:flex;gap:36px;margin-top:74px;color:#827b70;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}.hero-foot span:before{content:"✦";color:var(--gold);margin-right:10px}
 section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:clamp(20px,3vw,30px);margin-bottom:48px;min-width:0}.section-head h2{font-size:clamp(2.1rem,5vw,4.7rem);line-height:1;margin:13px 0 0;font-weight:400;letter-spacing:-.06em}.section-head p{max-width:360px;color:var(--muted);margin:0;font-size:.92rem}.intro-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,6vw,80px);align-items:center}.intro-copy h2{font-size:clamp(2.1rem,4.5vw,4rem);line-height:1.08;margin:18px 0 24px;font-weight:400;letter-spacing:-.055em}.intro-copy p{color:var(--muted);max-width:560px}.manifesto{min-width:0;border:1px solid var(--line);padding:clamp(24px,4vw,42px);background:linear-gradient(145deg,#171510,#0d0d0c);position:relative}.manifesto:before{content:"“";font:7rem Georgia;color:var(--gold);position:absolute;top:4px;left:24px;opacity:.65}.manifesto blockquote{font:italic clamp(1.4rem,2.3vw,1.8rem)/1.35 Georgia,serif;margin:48px 0 26px}.manifesto small{color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
 .services{background:#0d0d0c;border-block:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.service{min-width:0;padding:clamp(22px,2vw,30px) clamp(18px,2vw,27px);border:1px solid var(--line);background:linear-gradient(150deg,#151411,#0d0d0c);min-height:245px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:rgba(201,169,110,.55)}.num{font:1rem Georgia;color:var(--gold)}.service h3{font-size:clamp(1.08rem,1.3vw,1.2rem);font-weight:500;margin:35px 0 10px}.service p{font-size:.86rem;color:var(--muted);margin:0}.service .arrow{float:right;color:var(--gold);font-size:1.2rem}
-.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.project-card{min-width:0;min-height:100%;border:1px solid var(--line);background:linear-gradient(150deg,#171510,#0c0c0b);padding:clamp(22px,2vw,28px);display:flex;flex-direction:column;align-items:flex-start;transition:border-color .25s,transform .25s}
-.project-card:hover{transform:translateY(-4px);border-color:rgba(201,169,110,.55)}
-.project-index{font:1rem Georgia,serif;color:var(--gold);letter-spacing:.08em}
-.project-card h3{font:clamp(1.7rem,2.4vw,2.4rem)/1.08 Georgia,serif;margin:28px 0 14px}
-.project-card p{color:#b3ac9f;font-size:.88rem;margin:0 0 22px}
-.project-type{color:var(--gold);font-size:.65rem;letter-spacing:.16em;text-transform:uppercase}
+.work-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(18px,2.2vw,32px);align-items:stretch}
+.project-card{min-width:0;border:1px solid var(--line);background:linear-gradient(150deg,#171510,#0c0c0b);padding:clamp(20px,2.4vw,34px);display:flex;flex-direction:column;transition:border-color .3s,transform .3s,box-shadow .3s}
+.project-card:hover{transform:translateY(-4px);border-color:rgba(201,169,110,.55);box-shadow:0 24px 70px rgba(0,0,0,.24)}
+.project-card--aman{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,.8fr);align-items:center;gap:clamp(24px,4vw,60px)}
+.project-card--diet{grid-column:span 7}
+.project-card--geo{grid-column:span 5}
+.project-preview{position:relative;isolation:isolate;display:grid;place-items:center;min-width:0;overflow:hidden;border:1px solid rgba(226,203,159,.16);background:radial-gradient(ellipse at 70% 22%,rgba(201,169,110,.17),transparent 42%),linear-gradient(145deg,#191711,#0b0b0a)}
+.project-preview:before,.project-preview:after{content:"";position:absolute;z-index:-1;width:62%;aspect-ratio:1;border:1px solid rgba(201,169,110,.12);border-radius:50%;right:-18%;top:-35%}
+.project-preview:after{width:42%;right:5%;top:auto;bottom:-26%;border-color:rgba(201,169,110,.08)}
+.project-preview--aman{min-height:clamp(340px,34vw,500px);padding:clamp(16px,2.4vw,34px)}
+.project-preview--diet{min-height:clamp(360px,30vw,430px);padding:clamp(14px,1.8vw,24px);margin-bottom:clamp(24px,3vw,36px)}
+.project-preview--geo{min-height:clamp(330px,28vw,410px);padding:clamp(14px,2vw,24px);margin-bottom:clamp(24px,3vw,36px)}
+.project-shots{display:grid;align-items:center;gap:clamp(10px,1.5vw,18px);width:100%;min-width:0}
+.project-shots--aman{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-shots--diet{display:flex;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-color:rgba(201,169,110,.55) #11100d;scrollbar-width:thin;padding:6px 2px 12px}
+.project-shots--geo{grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,390px);margin:0 auto}
+.project-shot{min-width:0;max-width:100%;margin:0;scroll-snap-align:start}
+.project-shots--diet .project-shot{flex:0 0 clamp(150px,13vw,190px)}
+.project-shots--geo .project-shot{width:100%;max-width:185px;justify-self:center}
+.device-shot{padding:6px;border:1px solid rgba(234,213,167,.38);border-radius:clamp(16px,2vw,25px);background:linear-gradient(145deg,#28241b,#070706 70%);box-shadow:0 22px 48px rgba(0,0,0,.48)}
+.device-shot img{display:block;width:100%;height:auto;border-radius:clamp(10px,1.4vw,18px)}
+.project-shot figcaption{margin:8px 0 0;color:#a49a87;font-size:.58rem;line-height:1.4;letter-spacing:.08em;text-align:center;text-transform:uppercase}
+.project-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.project-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--gold);font-size:.64rem;letter-spacing:.15em;text-transform:uppercase}
+.project-number{color:#80745d;font-family:Georgia,serif}
+.project-card h3{margin:22px 0 14px;font:clamp(2rem,4vw,3.8rem)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.045em;overflow-wrap:break-word}
+.project-card--aman h3{font-size:clamp(2.5rem,5vw,5rem)}
+.project-card p{max-width:620px;margin:0 0 20px;color:#b3ac9f;font-size:clamp(.9rem,1.2vw,1rem);line-height:1.75}
+.project-tags{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 26px}
+.project-tags span{padding:6px 9px;border:1px solid rgba(226,203,159,.14);color:#c1b9aa;font-size:.64rem;letter-spacing:.04em}
 .project-card .btn{margin-top:auto}
-.project-features{padding-left:18px;margin:0 0 22px;color:#c1b9aa;font-size:.8rem}
-.project-features li+li{margin-top:7px}
-.project-card p.project-note{color:#a49e92;font-size:.75rem;border-top:1px solid var(--line);padding-top:16px;margin: auto 0 0}
-.project-card a:focus-visible,.navlinks a:focus-visible,.menu:focus-visible,.btn:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+.project-card--diet .project-copy,.project-card--geo .project-copy{flex:1}
+.project-card--geo .project-tags{margin-bottom:24px}
 .price-note{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,24px);padding:clamp(20px,2.5vw,28px);margin-top:22px;border:1px solid var(--line);background:linear-gradient(100deg,#171510,#0c0c0b)}
 .price-note p{margin:0;color:var(--muted);font-size:.86rem}
 .price-note strong{max-width:100%;color:var(--gold2);font:clamp(1.15rem,3.8vw,1.55rem)/1.3 Georgia,serif;overflow-wrap:break-word}
@@ -43,9 +64,10 @@ section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-conte
 .contact-details a{color:var(--gold2);overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.75rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:var(--white);letter-spacing:.18em;font-weight:700}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card:last-child{grid-column:1/-1}.navlinks{gap:20px}}
+@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card--aman{grid-column:1/-1;grid-template-columns:minmax(0,1fr)}.project-card--diet,.project-card--geo{grid-column:span 1}.project-preview--aman{min-height:clamp(300px,48vw,420px)}.navlinks{gap:20px}}
 @media(max-width:800px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;max-width:100%;background:#0c0c0b;padding:22px 24px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.navlinks.open{display:flex}.navcta{display:none}.menu{display:block;flex:0 0 auto}.hero{min-height:630px}.hero:before{right:-160px}.hero:after{right:-100px}.intro-grid{grid-template-columns:minmax(0,1fr);gap:36px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:25px}.step:nth-child(2){border-right:0}.step:nth-child(3){padding-left:0}.section-head{display:block}.section-head p{margin-top:20px}}
-@media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.brand{font-size:1rem;letter-spacing:.16em}.navlinks{top:68px;padding:20px 17px}.hero h1{font-size:clamp(2.7rem,12vw,4.1rem)}.hero-foot{gap:13px;flex-wrap:wrap;margin-top:55px}.hero-inner{padding:75px 0}.hero p{font-size:.95rem}.hero-actions .btn{width:100%}section{padding:78px 0}.service-grid{grid-template-columns:minmax(0,1fr)}.service{min-height:200px}.work-grid{grid-template-columns:minmax(0,1fr)}.project-card:last-child{grid-column:auto}.project-card{padding:22px}.steps{grid-template-columns:minmax(0,1fr)}.step,.step:not(:first-child){border-right:0;border-bottom:1px solid var(--line);padding:20px 0}.step:last-child{border:0}.footer-inner{align-items:flex-start;flex-direction:column}.manifesto{padding:28px}.manifesto blockquote{font-size:1.5rem}.price-note{align-items:flex-start;flex-direction:column;padding:22px}.price-note strong{font-size:clamp(1.1rem,5vw,1.45rem)}}
+@media(max-width:620px){.work-grid{grid-template-columns:minmax(0,1fr)}.project-card--aman,.project-card--diet,.project-card--geo{grid-column:1}.project-preview--aman{min-height:0;padding:14px}.project-shots--aman{display:flex;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-color:rgba(201,169,110,.55) #11100d;scrollbar-width:thin;padding:6px 2px 12px}.project-shots--aman .project-shot{flex:0 0 clamp(164px,54vw,220px)}.project-preview--diet{min-height:0}.project-preview--geo{min-height:0}}
+@media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.brand{font-size:1rem;letter-spacing:.16em}.navlinks{top:68px;padding:20px 17px}.hero h1{font-size:clamp(2.7rem,12vw,4.1rem)}.hero-foot{gap:13px;flex-wrap:wrap;margin-top:55px}.hero-inner{padding:75px 0}.hero p{font-size:.95rem}.hero-actions .btn{width:100%}section{padding:78px 0}.service-grid{grid-template-columns:minmax(0,1fr)}.service{min-height:200px}.steps{grid-template-columns:minmax(0,1fr)}.step,.step:not(:first-child){border-right:0;border-bottom:1px solid var(--line);padding:20px 0}.step:last-child{border:0}.footer-inner{align-items:flex-start;flex-direction:column}.manifesto{padding:28px}.manifesto blockquote{font-size:1.5rem}.price-note{align-items:flex-start;flex-direction:column;padding:22px}.price-note strong{font-size:clamp(1.1rem,5vw,1.45rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -117,34 +139,83 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.
     <div class="wrap">
       <div class="section-head reveal">
         <div><div class="eyebrow">03 / Selected work</div><h2 class="serif">Real work.<br><i class="gold">Made with purpose.</i></h2></div>
-        <p>Three genuine digital projects, each created to make useful information and tools easier to reach.</p>
+        <p>Distinctive digital experiences designed for learning, institutions and everyday life.</p>
       </div>
       <div class="work-grid">
-        <article class="project-card reveal">
-          <span class="project-index">01</span>
-          <span class="project-type">Education · Digital platform</span>
-          <h3>Aman TLM</h3>
-          <p>An interactive educational platform featuring digital Teaching Learning Materials, mathematics learning activities and educational resources.</p>
-          <a class="btn" href="https://amantlm.github.io/" target="_blank" rel="noopener noreferrer">Visit Live Website ↗</a>
+        <article class="project-card project-card--aman reveal">
+          <div class="project-preview project-preview--aman">
+            <div class="project-shots project-shots--aman" role="region" aria-label="Aman TLM screenshots; scroll horizontally for more" tabindex="0">
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/aman-tlm-home.jpg" alt="Aman TLM homepage on a phone" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Learning platform</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/aman-tlm-solar-system.jpg" alt="Aman TLM interactive solar system activity" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Interactive solar system</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/aman-tlm-prism-lab.jpg" alt="Aman TLM interactive prism and light activity" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Prism science activity</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span class="project-number">01</span><span>Educational technology · Interactive learning</span></div>
+            <h3>Aman TLM</h3>
+            <p>An interactive learning platform bringing digital teaching-learning materials and mathematics activities together for students and educators.</p>
+            <div class="project-tags"><span>Interactive mathematics</span><span>Digital teaching-learning materials</span></div>
+            <a class="btn primary" href="https://amantlm.github.io/" target="_blank" rel="noopener noreferrer">Explore Project ↗</a>
+          </div>
         </article>
-        <article class="project-card reveal">
-          <span class="project-index">02</span>
-          <span class="project-type">Institution · Website</span>
-          <h3>DIET Meerut</h3>
-          <p>A digital institutional website showcasing educational activities, institutional information and updates of DIET Meerut.</p>
-          <a class="btn" href="https://amantlm.github.io/dietaman/" target="_blank" rel="noopener noreferrer">Visit Live Website ↗</a>
+        <article class="project-card project-card--diet reveal">
+          <div class="project-preview project-preview--diet">
+            <div class="project-shots project-shots--diet" role="region" aria-label="DIET Meerut website screenshots; scroll horizontally for more" tabindex="0">
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-home.jpg" alt="DIET Meerut website homepage and institute building" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Institution homepage</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-map.jpg" alt="DIET Meerut location map and Facebook page section" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Location &amp; updates</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-course-list.jpg" alt="DIET Meerut semester theory papers page" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Course information</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-objective-test.jpg" alt="DIET Meerut objective test page" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Objective test</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span class="project-number">02</span><span>Institutional · Educational website</span></div>
+            <h3>DIET Meerut</h3>
+            <p>An institutional website presenting educational information, campus activities and announcements in a clear, accessible format.</p>
+            <div class="project-tags"><span>Institutional information</span><span>Activities &amp; announcements</span></div>
+            <a class="btn primary" href="https://amantlm.github.io/dietaman/" target="_blank" rel="noopener noreferrer">Explore Project ↗</a>
+          </div>
         </article>
-        <article class="project-card reveal">
-          <span class="project-index">03</span>
-          <span class="project-type">Android · Mobile application</span>
-          <h3>Geo-Tag Camera</h3>
-          <p>An Android application for capturing geo-tagged photographs, designed for a straightforward, ad-free experience.</p>
-          <ul class="project-features">
-            <li>Android application</li>
-            <li>Ad-free experience</li>
-            <li>Captures geo-tagged photographs</li>
-          </ul>
-          <a class="btn" href="downloads/Geo-Tag-Camera.apk" download="Geo-Tag-Camera.apk">Download APK ↓</a>
+        <article class="project-card project-card--geo reveal">
+          <div class="project-preview project-preview--geo">
+            <div class="project-shots project-shots--geo" role="region" aria-label="Geo-Tag Camera application screenshots">
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/geo-tag-camera-viewfinder.jpg" alt="Geo-Tag Camera Android app camera viewfinder" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Camera view</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <div class="device-shot"><img src="assets/portfolio/geo-tag-camera-capture.jpg" alt="Photograph captured with Geo-Tag Camera, showing its location details" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption>Geo-tagged capture</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span class="project-number">03</span><span>Android · Mobile application</span></div>
+            <h3>Geo-Tag Camera</h3>
+            <p>A real Android camera application for capturing geo-tagged photographs.</p>
+            <div class="project-tags"><span>Android application</span><span>Geo-tagged photography</span></div>
+            <a class="btn primary" href="downloads/Geo-Tag-Camera.apk" download="Geo-Tag-Camera.apk">Download APK ↓</a>
+          </div>
         </article>
       </div>
     </div>
