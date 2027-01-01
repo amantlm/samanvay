@@ -10,11 +10,11 @@
 :root{--bg:#090909;--panel:#11110f;--panel2:#171613;--gold:#c9a96e;--gold2:#ead5a7;--white:#f4f0e8;--muted:#a49e92;--line:rgba(226,203,159,.18);--max:1360px}
 *,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{overflow-wrap:break-word;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));max-width:100%;overflow-x:hidden;margin:0 auto}.eyebrow{color:var(--gold);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.gold{color:var(--gold)}.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.04em}.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-.nav{height:78px;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,30px)}.brand{display:flex;align-items:center;gap:12px;font-size:clamp(1rem,1.4vw,1.22rem);letter-spacing:.22em;font-weight:700;min-width:0}.brandmark{width:31px;height:31px;flex:0 0 31px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:1rem;transform:rotate(45deg)}.brandmark span{transform:rotate(-45deg)}.navlinks{display:flex;gap:clamp(14px,2vw,30px);color:#c7c0b3;font-size:.83rem;min-width:0}.navlinks a:hover{color:var(--gold)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;max-width:100%;padding:13px 19px;border:1px solid var(--gold);color:var(--gold2);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-align:center;overflow-wrap:anywhere;transition:.25s;background:transparent}.navcta:hover,.btn:hover{background:var(--gold);color:#111}.menu{display:none;max-width:100%;background:none;color:var(--white);border:1px solid var(--line);padding:9px 12px}
+.nav{height:78px;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,30px)}.brand{display:flex;align-items:center;gap:12px;font-size:clamp(1rem,1.4vw,1.22rem);letter-spacing:.22em;font-weight:700;min-width:0}.brandmark{width:31px;height:31px;flex:0 0 31px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:1rem;transform:rotate(45deg)}.brandmark span{transform:rotate(-45deg)}.navlinks{display:flex;gap:clamp(14px,2vw,30px);color:#c7c0b3;font-size:.83rem;min-width:0}.navlinks a:hover{color:var(--gold)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;max-width:100%;padding:13px 19px;border:1px solid var(--gold);color:var(--gold2);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-align:center;overflow-wrap:anywhere;transition:.25s;background:transparent}.navcta:hover,.btn:hover{background:var(--gold);color:#111}.language-switch{display:inline-flex;align-items:center;gap:2px;flex:0 0 auto;padding:3px;border:1px solid var(--line);color:#a49e92;font-size:.7rem;white-space:nowrap}.language-switch button{padding:6px 8px;border:0;background:transparent;color:#c7c0b3;cursor:pointer;font:inherit;line-height:1.3}.language-switch button[aria-pressed="true"]{background:var(--gold);color:#111}.language-switch button:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}.language-switch .separator{color:#70695d}.menu{display:none;max-width:100%;background:none;color:var(--white);border:1px solid var(--line);padding:9px 12px}
 .hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 42%,rgba(160,119,54,.14),transparent 38%),linear-gradient(120deg,#090909 45%,#11100d)}
 .hero:before{content:"";position:absolute;width:min(540px,85vw);height:min(540px,85vw);border:1px solid rgba(201,169,110,.14);border-radius:50%;right:-80px;top:60px;box-shadow:0 0 0 48px rgba(201,169,110,.025),0 0 0 96px rgba(201,169,110,.02)}
 .hero:after{content:"";position:absolute;width:min(360px,65vw);height:min(360px,65vw);border:1px solid rgba(201,169,110,.18);border-radius:50%;right:10px;top:150px}
-.hero-inner{position:relative;z-index:1;padding:90px 0 100px;max-width:790px}.hero h1{font-size:clamp(4rem,10vw,8.8rem);line-height:.88;margin:26px 0 30px;letter-spacing:-.075em;font-weight:500}.hero h1 span{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-weight:400}.hero p{max-width:540px;color:#bcb5a9;font-size:1.05rem;line-height:1.8}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}.btn.primary{background:var(--gold);color:#111}.btn.primary:hover{background:var(--gold2)}.hero-foot{display:flex;gap:36px;margin-top:74px;color:#827b70;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}.hero-foot span:before{content:"✦";color:var(--gold);margin-right:10px}
+.hero-inner{position:relative;z-index:1;padding:90px 0 100px;max-width:790px}.hero h1{font-size:clamp(4rem,10vw,8.8rem);line-height:.88;margin:26px 0 30px;letter-spacing:-.075em;font-weight:500}.hero h1 .hero-tagline-highlight{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-weight:400}.hero p{max-width:540px;color:#bcb5a9;font-size:1.05rem;line-height:1.8}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}.btn.primary{background:var(--gold);color:#111}.btn.primary:hover{background:var(--gold2)}.hero-foot{display:flex;gap:36px;margin-top:74px;color:#827b70;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}.hero-foot span:before{content:"✦";color:var(--gold);margin-right:10px}
 section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:clamp(20px,3vw,30px);margin-bottom:48px;min-width:0}.section-head h2{font-size:clamp(2.1rem,5vw,4.7rem);line-height:1;margin:13px 0 0;font-weight:400;letter-spacing:-.06em}.section-head p{max-width:360px;color:var(--muted);margin:0;font-size:.92rem}.intro-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,6vw,80px);align-items:center}.intro-copy h2{font-size:clamp(2.1rem,4.5vw,4rem);line-height:1.08;margin:18px 0 24px;font-weight:400;letter-spacing:-.055em}.intro-copy p{color:var(--muted);max-width:560px}.manifesto{min-width:0;border:1px solid var(--line);padding:clamp(24px,4vw,42px);background:linear-gradient(145deg,#171510,#0d0d0c);position:relative}.manifesto:before{content:"“";font:7rem Georgia;color:var(--gold);position:absolute;top:4px;left:24px;opacity:.65}.manifesto blockquote{font:italic clamp(1.4rem,2.3vw,1.8rem)/1.35 Georgia,serif;margin:48px 0 26px}.manifesto small{color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
 .services{background:#0d0d0c;border-block:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.service{min-width:0;padding:clamp(22px,2vw,30px) clamp(18px,2vw,27px);border:1px solid var(--line);background:linear-gradient(150deg,#151411,#0d0d0c);min-height:245px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:rgba(201,169,110,.55)}.num{font:1rem Georgia;color:var(--gold)}.service h3{font-size:clamp(1.08rem,1.3vw,1.2rem);font-weight:500;margin:35px 0 10px}.service p{font-size:.86rem;color:var(--muted);margin:0}.service .arrow{float:right;color:var(--gold);font-size:1.2rem}
 .work-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(18px,2.2vw,32px);align-items:stretch}
@@ -55,6 +55,7 @@ section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-conte
 .price-note strong{max-width:100%;color:var(--gold2);font:clamp(1.15rem,3.8vw,1.55rem)/1.3 Georgia,serif;overflow-wrap:break-word}
 
 .process{background:#0d0d0c;border-block:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:28px 22px 10px 0;border-right:1px solid var(--line)}.step:not(:first-child){padding-left:22px}.step:last-child{border:0}.step .n{font:2.5rem Georgia;color:var(--gold)}.step h3{font-weight:500;font-size:1.05rem;margin:18px 0 8px}.step p{font-size:.84rem;color:var(--muted);margin:0}
+.faq{background:#0d0d0c;border-block:1px solid var(--line)}.faq-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.faq-item{min-width:0;border:1px solid var(--line);padding:clamp(18px,2vw,26px);background:linear-gradient(150deg,#151411,#0d0d0c)}.faq-item summary{position:relative;padding-right:28px;color:var(--white);font-size:clamp(.95rem,1.25vw,1.08rem);font-weight:500;line-height:1.5;cursor:pointer;list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:"+";position:absolute;right:0;top:0;color:var(--gold);font-size:1.2rem}.faq-item[open] summary:after{content:"−"}.faq-item p{margin:14px 0 0;color:var(--muted);font-size:.86rem}
 .cta{padding:95px 0;background:radial-gradient(ellipse at 50% 100%,rgba(201,169,110,.15),transparent 55%),#11100d;text-align:center;border-bottom:1px solid var(--line)}.cta h2{font:clamp(2.8rem,6vw,5.7rem)/1.05 Georgia,serif;letter-spacing:-.06em;max-width:800px;margin:18px auto}.cta p{color:var(--muted);max-width:520px;margin:0 auto 30px}
 .contact-box{width:min(100%,760px);min-width:0;margin:0 auto;border:1px solid var(--line);padding:clamp(24px,5vw,48px);background:linear-gradient(145deg,#171510,#0d0d0c);text-align:center;overflow-wrap:break-word}
 .contact-box h2{max-width:640px;margin:18px auto 12px;font-size:clamp(1.2rem,4.5vw,2.1rem);line-height:1.5;font-weight:500}
@@ -64,10 +65,11 @@ section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-conte
 .contact-details a{color:var(--gold2);overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.75rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:var(--white);letter-spacing:.18em;font-weight:700}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card--aman{grid-column:1/-1;grid-template-columns:minmax(0,1fr)}.project-card--diet,.project-card--geo{grid-column:span 1}.project-preview--aman{min-height:clamp(300px,48vw,420px)}.navlinks{gap:20px}}
+html:lang(hi) body{font-family:"Nirmala UI","Noto Sans Devanagari",Inter,ui-sans-serif,system-ui,sans-serif;line-height:1.75}html:lang(hi) .serif,html:lang(hi) .hero h1 .hero-tagline-highlight,html:lang(hi) .price-note strong{font-family:"Nirmala UI","Noto Sans Devanagari",ui-sans-serif,system-ui,sans-serif;letter-spacing:0}html:lang(hi) .hero h1{font-size:clamp(2.35rem,8vw,7rem);line-height:1.28;letter-spacing:-.02em}html:lang(hi) .hero h1 .hero-tagline-highlight{font-style:normal}html:lang(hi) .section-head h2,html:lang(hi) .intro-copy h2,html:lang(hi) .cta h2{line-height:1.35;letter-spacing:0}html:lang(hi) .project-card h3{line-height:1.2;letter-spacing:0}html:lang(hi) .eyebrow{letter-spacing:.12em}html:lang(hi) .btn,html:lang(hi) .navcta{letter-spacing:.03em}
+@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card--aman{grid-column:1/-1;grid-template-columns:minmax(0,1fr)}.project-card--diet,.project-card--geo{grid-column:span 1}.project-preview--aman{min-height:clamp(300px,48vw,420px)}.navlinks{gap:12px}.faq-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;max-width:100%;background:#0c0c0b;padding:22px 24px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.navlinks.open{display:flex}.navcta{display:none}.menu{display:block;flex:0 0 auto}.hero{min-height:630px}.hero:before{right:-160px}.hero:after{right:-100px}.intro-grid{grid-template-columns:minmax(0,1fr);gap:36px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:25px}.step:nth-child(2){border-right:0}.step:nth-child(3){padding-left:0}.section-head{display:block}.section-head p{margin-top:20px}}
 @media(max-width:620px){.work-grid{grid-template-columns:minmax(0,1fr)}.project-card--aman,.project-card--diet,.project-card--geo{grid-column:1}.project-preview--aman{min-height:0;padding:14px}.project-shots--aman{display:flex;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-color:rgba(201,169,110,.55) #11100d;scrollbar-width:thin;padding:6px 2px 12px}.project-shots--aman .project-shot{flex:0 0 clamp(164px,54vw,220px)}.project-preview--diet{min-height:0}.project-preview--geo{min-height:0}}
-@media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.brand{font-size:1rem;letter-spacing:.16em}.navlinks{top:68px;padding:20px 17px}.hero h1{font-size:clamp(2.7rem,12vw,4.1rem)}.hero-foot{gap:13px;flex-wrap:wrap;margin-top:55px}.hero-inner{padding:75px 0}.hero p{font-size:.95rem}.hero-actions .btn{width:100%}section{padding:78px 0}.service-grid{grid-template-columns:minmax(0,1fr)}.service{min-height:200px}.steps{grid-template-columns:minmax(0,1fr)}.step,.step:not(:first-child){border-right:0;border-bottom:1px solid var(--line);padding:20px 0}.step:last-child{border:0}.footer-inner{align-items:flex-start;flex-direction:column}.manifesto{padding:28px}.manifesto blockquote{font-size:1.5rem}.price-note{align-items:flex-start;flex-direction:column;padding:22px}.price-note strong{font-size:clamp(1.1rem,5vw,1.45rem)}}
+@media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px;gap:7px}.brand{gap:8px;font-size:1rem;letter-spacing:.1em}.brandmark{width:27px;height:27px;flex-basis:27px}.language-switch{font-size:.64rem}.language-switch button{padding:5px 6px}.menu{padding:8px 9px}.navlinks{top:68px;padding:20px 17px}.hero h1{font-size:clamp(2.7rem,12vw,4.1rem)}.hero-foot{gap:13px;flex-wrap:wrap;margin-top:55px}.hero-inner{padding:75px 0}.hero p{font-size:.95rem}.hero-actions .btn{width:100%}section{padding:78px 0}.service-grid{grid-template-columns:minmax(0,1fr)}.service{min-height:200px}.steps,.faq-list{grid-template-columns:minmax(0,1fr)}.step,.step:not(:first-child){border-right:0;border-bottom:1px solid var(--line);padding:20px 0}.step:last-child{border:0}.footer-inner{align-items:flex-start;flex-direction:column}.manifesto{padding:28px}.manifesto blockquote{font-size:1.5rem}.price-note{align-items:flex-start;flex-direction:column;padding:22px}.price-note strong{font-size:clamp(1.1rem,5vw,1.45rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -75,26 +77,31 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.
 <div class="topline"></div>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="SAMANVAY home"><span class="brandmark"><span>S</span></span>SAMANVAY</a>
-    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-      <a href="#about">Studio</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a>
+    <a class="brand" href="#home" aria-label="SAMANVAY home" data-i18n-attr="aria-label:homeLabel"><span class="brandmark"><span>S</span></span>SAMANVAY</a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation" data-i18n-attr="aria-label:navLabel">
+      <a href="#about" data-i18n="navStudio">Studio</a><a href="#services" data-i18n="navServices">Services</a><a href="#work" data-i18n="navWork">Work</a><a href="#faq" data-i18n="navFaq">FAQ</a><a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
-    <a class="navcta" href="#contact">Start a project ↗</a>
-    <button class="menu" id="menu" type="button" aria-label="Open navigation" aria-controls="navlinks" aria-expanded="false">Menu</button>
+    <div class="language-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:languageLabel">
+      <button type="button" class="language-choice" data-language="en" aria-pressed="true">EN</button>
+      <span class="separator" aria-hidden="true">|</span>
+      <button type="button" class="language-choice" data-language="hi" aria-pressed="false">हिन्दी</button>
+    </div>
+    <a class="navcta" href="#contact"><span data-i18n="navStartProject">Start a project</span> ↗</a>
+    <button class="menu" id="menu" type="button" aria-label="Open navigation" data-i18n-attr="aria-label:menuOpenLabel" aria-controls="navlinks" aria-expanded="false">Menu</button>
   </div>
 </header>
 <main id="home">
   <section class="hero">
     <div class="wrap">
       <div class="hero-inner">
-        <div class="eyebrow">SAMANVAY · Digital Design Studio</div>
-        <h1>ideas connected,<br><span>vision created.</span></h1>
-        <p>We connect thoughtful design and purposeful technology to create clear, considered digital experiences for institutions and growing businesses.</p>
+        <div class="eyebrow" data-i18n="heroEyebrow">SAMANVAY · Digital Design Studio</div>
+        <h1><span data-i18n="heroTaglineOne">ideas connected,</span><br><span class="hero-tagline-highlight" data-i18n="heroTaglineTwo">vision created.</span></h1>
+        <p data-i18n="heroIntro">We connect thoughtful design and purposeful technology to create clear, considered digital experiences for institutions and growing businesses.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#work">Explore our work <span>↗</span></a>
-          <a class="btn" href="#contact">Let’s talk <span>↗</span></a>
+          <a class="btn primary" href="#work"><span data-i18n="heroExplore">Explore our work</span> <span>↗</span></a>
+          <a class="btn" href="#contact"><span data-i18n="heroTalk">Let’s talk</span> <span>↗</span></a>
         </div>
-        <div class="hero-foot"><span>Strategy-led</span><span>Design-minded</span><span>Built with purpose</span></div>
+        <div class="hero-foot"><span data-i18n="heroPillarOne">Strategy-led</span><span data-i18n="heroPillarTwo">Design-minded</span><span data-i18n="heroPillarThree">Built with purpose</span></div>
       </div>
     </div>
   </section>
@@ -102,14 +109,14 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.
   <section id="about">
     <div class="wrap intro-grid">
       <div class="intro-copy reveal">
-        <div class="eyebrow">01 / The studio</div>
-        <h2 class="serif">Good design is not decoration. <span class="gold">It is direction.</span></h2>
-        <p>SAMANVAY means bringing ideas together with clarity and purpose. We are building a digital studio focused on useful, elegant and accessible online experiences.</p>
-        <p>From a school’s first website to a growing organisation’s digital presence, our approach stays the same: understand first, design with intent, and build for real people.</p>
+        <div class="eyebrow" data-i18n="aboutEyebrow">01 / The studio</div>
+        <h2 class="serif"><span data-i18n="aboutHeadingOne">Good design is not decoration.</span> <span class="gold" data-i18n="aboutHeadingTwo">It is direction.</span></h2>
+        <p data-i18n="aboutParagraphOne">SAMANVAY means bringing ideas together with clarity and purpose. We are building a digital studio focused on useful, elegant and accessible online experiences.</p>
+        <p data-i18n="aboutParagraphTwo">From a school’s first website to a growing organisation’s digital presence, our approach stays the same: understand first, design with intent, and build for real people.</p>
       </div>
       <div class="manifesto reveal">
-        <blockquote>“When every detail works together, the experience feels effortless.”</blockquote>
-        <small>The Samanvay principle</small>
+        <blockquote data-i18n="manifestoQuote">“When every detail works together, the experience feels effortless.”</blockquote>
+        <small data-i18n="manifestoLabel">The Samanvay principle</small>
       </div>
     </div>
   </section>
@@ -117,20 +124,20 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.
   <section class="services" id="services">
     <div class="wrap">
       <div class="section-head reveal">
-        <div><div class="eyebrow">02 / What we do</div><h2 class="serif">Thoughtful by design.<br><i class="gold">Purposeful by nature.</i></h2></div>
-        <p>Focused digital services for institutions and businesses that want a clearer, more confident presence online.</p>
+        <div><div class="eyebrow" data-i18n="servicesEyebrow">02 / What we do</div><h2 class="serif"><span data-i18n="servicesHeadingOne">Thoughtful by design.</span><br><i class="gold" data-i18n="servicesHeadingTwo">Purposeful by nature.</i></h2></div>
+        <p data-i18n="servicesIntro">Focused digital services for institutions and businesses that want a clearer, more confident presence online.</p>
       </div>
       <div class="service-grid">
-        <article class="service reveal"><span class="num">01</span><span class="arrow">↗</span><h3>Website Design & Development</h3><p>Responsive, refined websites that make your organisation easy to discover, understand and trust.</p></article>
-        <article class="service reveal"><span class="num">02</span><span class="arrow">↗</span><h3>Education Website Solutions</h3><p>Purpose-built websites for schools, colleges and learning institutions, with clear information architecture.</p></article>
-        <article class="service reveal"><span class="num">03</span><span class="arrow">↗</span><h3>Brand & Visual Identity</h3><p>A consistent visual language across your website, digital documents and communication materials.</p></article>
-        <article class="service reveal"><span class="num">04</span><span class="arrow">↗</span><h3>Website Care & Updates</h3><p>Practical support to keep your website current, organised and useful after launch.</p></article>
-        <article class="service reveal"><span class="num">05</span><span class="arrow">↗</span><h3>Digital Products</h3><p>Simple, focused digital tools and experiences designed around real user needs.</p></article>
-        <article class="service reveal"><span class="num">06</span><span class="arrow">↗</span><h3>AI & Emerging Technology</h3><p>Exploring useful ways to bring automation and intelligent features into everyday workflows.</p></article>
+        <article class="service reveal"><span class="num">01</span><span class="arrow">↗</span><h3 data-i18n="serviceOneTitle">Website Design &amp; Development</h3><p data-i18n="serviceOneBody">Responsive, refined websites that make your organisation easy to discover, understand and trust.</p></article>
+        <article class="service reveal"><span class="num">02</span><span class="arrow">↗</span><h3 data-i18n="serviceTwoTitle">Education Website Solutions</h3><p data-i18n="serviceTwoBody">Purpose-built websites for schools, colleges and learning institutions, with clear information architecture.</p></article>
+        <article class="service reveal"><span class="num">03</span><span class="arrow">↗</span><h3 data-i18n="serviceThreeTitle">Brand &amp; Visual Identity</h3><p data-i18n="serviceThreeBody">A consistent visual language across your website, digital documents and communication materials.</p></article>
+        <article class="service reveal"><span class="num">04</span><span class="arrow">↗</span><h3 data-i18n="serviceFourTitle">Website Care &amp; Updates</h3><p data-i18n="serviceFourBody">Practical support to keep your website current, organised and useful after launch.</p></article>
+        <article class="service reveal"><span class="num">05</span><span class="arrow">↗</span><h3 data-i18n="serviceFiveTitle">Digital Products</h3><p data-i18n="serviceFiveBody">Simple, focused digital tools and experiences designed around real user needs.</p></article>
+        <article class="service reveal"><span class="num">06</span><span class="arrow">↗</span><h3 data-i18n="serviceSixTitle">AI &amp; Emerging Technology</h3><p data-i18n="serviceSixBody">Exploring useful ways to bring automation and intelligent features into everyday workflows.</p></article>
       </div>
       <div class="price-note reveal">
-        <p>A clear starting point for your next website.</p>
-        <strong>Website development from ₹1,999</strong>
+        <p data-i18n="priceIntro">A clear starting point for your next website.</p>
+        <strong data-i18n="priceLabel">Website development from ₹1,999</strong>
       </div>
     </div>
   </section>
@@ -138,83 +145,83 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.
   <section id="work">
     <div class="wrap">
       <div class="section-head reveal">
-        <div><div class="eyebrow">03 / Selected work</div><h2 class="serif">Real work.<br><i class="gold">Made with purpose.</i></h2></div>
-        <p>Distinctive digital experiences designed for learning, institutions and everyday life.</p>
+        <div><div class="eyebrow" data-i18n="workEyebrow">03 / Selected work</div><h2 class="serif"><span data-i18n="workHeadingOne">Real work.</span><br><i class="gold" data-i18n="workHeadingTwo">Made with purpose.</i></h2></div>
+        <p data-i18n="workIntro">Distinctive digital experiences designed for learning, institutions and everyday life.</p>
       </div>
       <div class="work-grid">
         <article class="project-card project-card--aman reveal">
           <div class="project-preview project-preview--aman">
-            <div class="project-shots project-shots--aman" role="region" aria-label="Aman TLM screenshots; scroll horizontally for more" tabindex="0">
+            <div class="project-shots project-shots--aman" role="region" aria-label="Aman TLM screenshots; scroll horizontally for more" data-i18n-attr="aria-label:amanGalleryLabel" tabindex="0">
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/aman-tlm-home.jpg" alt="Aman TLM homepage on a phone" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Learning platform</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/aman-tlm-home.jpg" alt="Aman TLM homepage on a phone" data-i18n-attr="alt:amanHomeAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="amanHomeCaption">Learning platform</figcaption>
               </figure>
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/aman-tlm-solar-system.jpg" alt="Aman TLM interactive solar system activity" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Interactive solar system</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/aman-tlm-solar-system.jpg" alt="Aman TLM interactive solar system activity" data-i18n-attr="alt:amanSolarAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="amanSolarCaption">Interactive solar system</figcaption>
               </figure>
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/aman-tlm-prism-lab.jpg" alt="Aman TLM interactive prism and light activity" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Prism science activity</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/aman-tlm-prism-lab.jpg" alt="Aman TLM interactive prism and light activity" data-i18n-attr="alt:amanPrismAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="amanPrismCaption">Prism science activity</figcaption>
               </figure>
             </div>
           </div>
           <div class="project-copy">
-            <div class="project-meta"><span class="project-number">01</span><span>Educational technology · Interactive learning</span></div>
+            <div class="project-meta"><span class="project-number">01</span><span data-i18n="amanMeta">Educational technology · Interactive learning</span></div>
             <h3>Aman TLM</h3>
-            <p>An interactive learning platform bringing digital teaching-learning materials and mathematics activities together for students and educators.</p>
-            <div class="project-tags"><span>Interactive mathematics</span><span>Digital teaching-learning materials</span></div>
-            <a class="btn primary" href="https://amantlm.github.io/" target="_blank" rel="noopener noreferrer">Explore Project ↗</a>
+            <p data-i18n="amanDescription">An interactive learning platform bringing digital teaching-learning materials and mathematics activities together for students and educators.</p>
+            <div class="project-tags"><span data-i18n="amanTagOne">Interactive mathematics</span><span data-i18n="amanTagTwo">Digital teaching-learning materials</span></div>
+            <a class="btn primary" href="https://amantlm.github.io/" target="_blank" rel="noopener noreferrer"><span data-i18n="exploreProject">Explore Project</span> ↗</a>
           </div>
         </article>
         <article class="project-card project-card--diet reveal">
           <div class="project-preview project-preview--diet">
-            <div class="project-shots project-shots--diet" role="region" aria-label="DIET Meerut website screenshots; scroll horizontally for more" tabindex="0">
+            <div class="project-shots project-shots--diet" role="region" aria-label="DIET Meerut website screenshots; scroll horizontally for more" data-i18n-attr="aria-label:dietGalleryLabel" tabindex="0">
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/diet-meerut-home.jpg" alt="DIET Meerut website homepage and institute building" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Institution homepage</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-home.jpg" alt="DIET Meerut website homepage and institute building" data-i18n-attr="alt:dietHomeAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="dietHomeCaption">Institution homepage</figcaption>
               </figure>
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/diet-meerut-map.jpg" alt="DIET Meerut location map and Facebook page section" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Location &amp; updates</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-map.jpg" alt="DIET Meerut location map and Facebook page section" data-i18n-attr="alt:dietMapAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="dietMapCaption">Location &amp; updates</figcaption>
               </figure>
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/diet-meerut-course-list.jpg" alt="DIET Meerut semester theory papers page" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Course information</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-course-list.jpg" alt="DIET Meerut semester theory papers page" data-i18n-attr="alt:dietCourseAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="dietCourseCaption">Course information</figcaption>
               </figure>
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/diet-meerut-objective-test.jpg" alt="DIET Meerut objective test page" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Objective test</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/diet-meerut-objective-test.jpg" alt="DIET Meerut objective test page" data-i18n-attr="alt:dietTestAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="dietTestCaption">Objective test</figcaption>
               </figure>
             </div>
           </div>
           <div class="project-copy">
-            <div class="project-meta"><span class="project-number">02</span><span>Institutional · Educational website</span></div>
+            <div class="project-meta"><span class="project-number">02</span><span data-i18n="dietMeta">Institutional · Educational website</span></div>
             <h3>DIET Meerut</h3>
-            <p>An institutional website presenting educational information, campus activities and announcements in a clear, accessible format.</p>
-            <div class="project-tags"><span>Institutional information</span><span>Activities &amp; announcements</span></div>
-            <a class="btn primary" href="https://amantlm.github.io/dietaman/" target="_blank" rel="noopener noreferrer">Explore Project ↗</a>
+            <p data-i18n="dietDescription">An institutional website presenting educational information, campus activities and announcements in a clear, accessible format.</p>
+            <div class="project-tags"><span data-i18n="dietTagOne">Institutional information</span><span data-i18n="dietTagTwo">Activities &amp; announcements</span></div>
+            <a class="btn primary" href="https://amantlm.github.io/dietaman/" target="_blank" rel="noopener noreferrer"><span data-i18n="exploreProject">Explore Project</span> ↗</a>
           </div>
         </article>
         <article class="project-card project-card--geo reveal">
           <div class="project-preview project-preview--geo">
-            <div class="project-shots project-shots--geo" role="region" aria-label="Geo-Tag Camera application screenshots">
+            <div class="project-shots project-shots--geo" role="region" aria-label="Geo-Tag Camera application screenshots" data-i18n-attr="aria-label:geoGalleryLabel">
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/geo-tag-camera-viewfinder.jpg" alt="Geo-Tag Camera Android app camera viewfinder" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Camera view</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/geo-tag-camera-viewfinder.jpg" alt="Geo-Tag Camera Android app camera viewfinder" data-i18n-attr="alt:geoViewfinderAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="geoViewfinderCaption">Camera view</figcaption>
               </figure>
               <figure class="project-shot">
-                <div class="device-shot"><img src="assets/portfolio/geo-tag-camera-capture.jpg" alt="Photograph captured with Geo-Tag Camera, showing its location details" width="1080" height="2340" loading="lazy" decoding="async"></div>
-                <figcaption>Geo-tagged capture</figcaption>
+                <div class="device-shot"><img src="assets/portfolio/geo-tag-camera-capture.jpg" alt="Photograph captured with Geo-Tag Camera, showing its location details" data-i18n-attr="alt:geoCaptureAlt" width="1080" height="2340" loading="lazy" decoding="async"></div>
+                <figcaption data-i18n="geoCaptureCaption">Geo-tagged capture</figcaption>
               </figure>
             </div>
           </div>
           <div class="project-copy">
-            <div class="project-meta"><span class="project-number">03</span><span>Android · Mobile application</span></div>
+            <div class="project-meta"><span class="project-number">03</span><span data-i18n="geoMeta">Android · Mobile application</span></div>
             <h3>Geo-Tag Camera</h3>
-            <p>A real Android camera application for capturing geo-tagged photographs.</p>
-            <div class="project-tags"><span>Android application</span><span>Geo-tagged photography</span></div>
-            <a class="btn primary" href="downloads/Geo-Tag-Camera.apk" download="Geo-Tag-Camera.apk">Download APK ↓</a>
+            <p data-i18n="geoDescription">A real Android camera application for capturing geo-tagged photographs.</p>
+            <div class="project-tags"><span data-i18n="geoTagOne">Android application</span><span data-i18n="geoTagTwo">Geo-tagged photography</span></div>
+            <a class="btn primary" href="downloads/Geo-Tag-Camera.apk" download="Geo-Tag-Camera.apk"><span data-i18n="downloadApk">Download APK</span> ↓</a>
           </div>
         </article>
       </div>
@@ -224,53 +231,106 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.
   <section class="process" id="process">
     <div class="wrap">
       <div class="section-head reveal">
-        <div><div class="eyebrow">04 / How we work</div><h2 class="serif">Clarity at every<br><i class="gold">step.</i></h2></div>
-        <p>A simple, collaborative process keeps projects focused, transparent and moving in the right direction.</p>
+      <div><div class="eyebrow" data-i18n="processEyebrow">04 / How we work</div><h2 class="serif"><span data-i18n="processHeadingOne">Clarity at every</span><br><i class="gold" data-i18n="processHeadingTwo">step.</i></h2></div>
+      <p data-i18n="processIntro">A simple, collaborative process keeps projects focused, transparent and moving in the right direction.</p>
       </div>
       <div class="steps">
-        <div class="step reveal"><div class="n">01</div><h3>Discover</h3><p>Understand your goals, audience, content and priorities.</p></div>
-        <div class="step reveal"><div class="n">02</div><h3>Design</h3><p>Shape the structure and visual direction around your needs.</p></div>
-        <div class="step reveal"><div class="n">03</div><h3>Develop</h3><p>Build, review and refine the experience across devices.</p></div>
-        <div class="step reveal"><div class="n">04</div><h3>Deliver</h3><p>Launch with care and discuss ongoing support where needed.</p></div>
+      <div class="step reveal"><div class="n">01</div><h3 data-i18n="stepOneTitle">Discover</h3><p data-i18n="stepOneBody">Understand your goals, audience, content and priorities.</p></div>
+      <div class="step reveal"><div class="n">02</div><h3 data-i18n="stepTwoTitle">Design</h3><p data-i18n="stepTwoBody">Shape the structure and visual direction around your needs.</p></div>
+      <div class="step reveal"><div class="n">03</div><h3 data-i18n="stepThreeTitle">Develop</h3><p data-i18n="stepThreeBody">Build, review and refine the experience across devices.</p></div>
+      <div class="step reveal"><div class="n">04</div><h3 data-i18n="stepFourTitle">Deliver</h3><p data-i18n="stepFourBody">Launch with care and discuss ongoing support where needed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+      <div><div class="eyebrow" data-i18n="faqEyebrow">Common questions</div><h2 class="serif"><span data-i18n="faqHeadingOne">Clear answers.</span><br><i class="gold" data-i18n="faqHeadingTwo">No surprises.</i></h2></div>
+      <p data-i18n="faqIntro">A few helpful details before we begin a conversation.</p>
+      </div>
+      <div class="faq-list">
+      <details class="faq-item reveal"><summary data-i18n="faqOneQuestion">What is the starting price for website development?</summary><p data-i18n="faqOneAnswer">Website development starts at ₹1,999. Share your requirements to discuss the right scope.</p></details>
+      <details class="faq-item reveal"><summary data-i18n="faqTwoQuestion">Do you work with schools and educational institutions?</summary><p data-i18n="faqTwoAnswer">Yes. Our services include websites for schools, colleges and learning institutions.</p></details>
+      <details class="faq-item reveal"><summary data-i18n="faqThreeQuestion">How can I discuss a project?</summary><p data-i18n="faqThreeAnswer">Reach out directly by email or WhatsApp. We’ll start with a conversation.</p></details>
       </div>
     </div>
   </section>
 
   <section class="cta">
     <div class="wrap reveal">
-      <div class="eyebrow">Have a meaningful project?</div>
-      <h2 class="serif">Let’s make your next move <i class="gold">count.</i></h2>
-      <p>Tell us what you are building. We’ll start with a conversation, understand what matters and explore the right way forward.</p>
-      <a class="btn primary" href="#contact">Start a conversation ↗</a>
+      <div class="eyebrow" data-i18n="ctaEyebrow">Have a meaningful project?</div>
+      <h2 class="serif"><span data-i18n="ctaHeadingOne">Let’s make your next move</span> <i class="gold" data-i18n="ctaHeadingTwo">count.</i></h2>
+      <p data-i18n="ctaIntro">Tell us what you are building. We’ll start with a conversation, understand what matters and explore the right way forward.</p>
+      <a class="btn primary" href="#contact"><span data-i18n="ctaButton">Start a conversation</span> ↗</a>
     </div>
   </section>
 
   <section id="contact">
     <div class="wrap">
       <div class="contact-box reveal">
-        <div class="eyebrow">05 / Get in touch</div>
-        <h2>Get in Touch</h2>
-        <p class="contact-intro">For any enquiries or project discussions, feel free to reach out to us directly via email or WhatsApp.</p>
+        <div class="eyebrow" data-i18n="contactEyebrow">05 / Get in touch</div>
+        <h2 data-i18n="contactHeading">Get in Touch</h2>
+        <p class="contact-intro" data-i18n="contactIntro">For any enquiries or project discussions, feel free to reach out to us directly via email or WhatsApp.</p>
         <div class="contact-details">
-          <p><strong>Email:</strong> <a href="mailto:Tachnikals@gmail.com">Tachnikals@gmail.com</a></p>
-          <p><strong>Phone / WhatsApp:</strong> <a href="tel:+917906877707">+91 79068 77707</a></p>
+          <p><strong data-i18n="emailLabel">Email:</strong> <a href="mailto:Tachnikals@gmail.com">Tachnikals@gmail.com</a></p>
+          <p><strong data-i18n="phoneLabel">Phone / WhatsApp:</strong> <a href="tel:+917906877707">+91 79068 77707</a></p>
         </div>
-        <a class="btn primary" href="https://wa.me/917906877707?text=Hello%20SAMANVAY%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">Continue on WhatsApp ↗</a>
+        <a class="btn primary" href="https://wa.me/917906877707?text=Hello%20SAMANVAY%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." data-whatsapp-link target="_blank" rel="noopener noreferrer"><span data-i18n="whatsappButton">Continue on WhatsApp</span> ↗</a>
       </div>
     </div>
   </section>
 </main>
 <footer>
   <div class="wrap footer-inner">
-    <div><span class="footer-brand">SAMANVAY.</span><span> &nbsp; Digital Studio</span></div>
-    <div>© <span id="year"></span> SAMANVAY. Thoughtfully made.</div>
-    <a href="#home">Back to top ↑</a>
+    <div><span class="footer-brand">SAMANVAY.</span><span> &nbsp; <span data-i18n="footerStudio">Digital Studio</span></span></div>
+    <div>© <span id="year"></span> SAMANVAY. <span data-i18n="footerTagline">Thoughtfully made.</span></div>
+    <a href="#home" data-i18n="backToTop">Back to top ↑</a>
   </div>
 </footer>
 <script>
-const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close':'Menu'});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu'}));
+const hindiText={
+  pageTitle:"SAMANVAY — डिजिटल डिज़ाइन स्टूडियो",
+  metaDescription:"SAMANVAY डिजिटल डिज़ाइन स्टूडियो — विचार जुड़े, दृष्टि साकार। संस्थानों और बढ़ते व्यवसायों के लिए प्रीमियम वेबसाइट डिज़ाइन और विकास।",
+  homeLabel:"SAMANVAY होम",navLabel:"मुख्य नेविगेशन",languageLabel:"भाषा चुनें",menuOpenLabel:"नेविगेशन खोलें",menuCloseLabel:"नेविगेशन बंद करें",menuOpen:"मेन्यू",menuClose:"बंद करें",
+  navStudio:"स्टूडियो",navServices:"सेवाएँ",navWork:"काम",navFaq:"सवाल-जवाब",navContact:"संपर्क",navStartProject:"प्रोजेक्ट शुरू करें",
+  heroEyebrow:"SAMANVAY · डिजिटल डिज़ाइन स्टूडियो",heroTaglineOne:"विचार जुड़े,",heroTaglineTwo:"दृष्टि साकार।",heroIntro:"हम विचारपूर्ण डिज़ाइन और उद्देश्यपूर्ण तकनीक को जोड़कर संस्थानों और विकसित होते व्यवसायों के लिए स्पष्ट, सहज और सार्थक डिजिटल अनुभव बनाते हैं।",heroExplore:"हमारा काम देखें",heroTalk:"बात करें",heroPillarOne:"रणनीति-आधारित",heroPillarTwo:"डिज़ाइन-केंद्रित",heroPillarThree:"उद्देश्यपूर्ण निर्माण",
+  aboutEyebrow:"01 / हमारा स्टूडियो",aboutHeadingOne:"अच्छा डिज़ाइन केवल सजावट नहीं।",aboutHeadingTwo:"यह दिशा देता है।",aboutParagraphOne:"SAMANVAY का अर्थ है विचारों को स्पष्टता और उद्देश्य के साथ जोड़ना। हमारा डिजिटल स्टूडियो उपयोगी, सुरुचिपूर्ण और सहज ऑनलाइन अनुभव बनाने पर केंद्रित है।",aboutParagraphTwo:"किसी स्कूल की पहली वेबसाइट से लेकर बढ़ते संगठन की डिजिटल पहचान तक, हमारा तरीका एक ही रहता है: पहले समझना, सोच-समझकर डिज़ाइन करना और लोगों के लिए निर्माण करना।",manifestoQuote:"“जब हर छोटी बात सही तालमेल में हो, तो अनुभव सहज लगता है।”",manifestoLabel:"SAMANVAY का सिद्धांत",
+  servicesEyebrow:"02 / हमारी सेवाएँ",servicesHeadingOne:"सोच-समझकर डिज़ाइन।",servicesHeadingTwo:"उद्देश्य के साथ निर्माण।",servicesIntro:"उन संस्थानों और व्यवसायों के लिए केंद्रित डिजिटल सेवाएँ, जो अपनी ऑनलाइन पहचान को अधिक स्पष्ट और भरोसेमंद बनाना चाहते हैं।",
+  serviceOneTitle:"वेबसाइट डिज़ाइन और विकास",serviceOneBody:"उत्तरदायी और सुघड़ वेबसाइटें, जिनसे लोग आपके संगठन को आसानी से खोजें, समझें और उस पर भरोसा करें।",serviceTwoTitle:"शिक्षा संस्थानों के लिए वेबसाइटें",serviceTwoBody:"स्कूलों, कॉलेजों और शिक्षण संस्थानों के लिए स्पष्ट सूचना-संरचना वाली उद्देश्यपूर्ण वेबसाइटें।",serviceThreeTitle:"ब्रांड और दृश्य पहचान",serviceThreeBody:"आपकी वेबसाइट, डिजिटल दस्तावेज़ों और संचार सामग्री में एक सुसंगत दृश्य भाषा।",serviceFourTitle:"वेबसाइट देखभाल और अपडेट",serviceFourBody:"लॉन्च के बाद वेबसाइट को अद्यतन, व्यवस्थित और उपयोगी बनाए रखने के लिए व्यावहारिक सहयोग।",serviceFiveTitle:"डिजिटल उत्पाद",serviceFiveBody:"वास्तविक उपयोगकर्ताओं की ज़रूरतों के अनुसार सरल और केंद्रित डिजिटल टूल व अनुभव।",serviceSixTitle:"AI और उभरती तकनीक",serviceSixBody:"रोज़मर्रा के कामों में स्वचालन और बुद्धिमान सुविधाओं के उपयोगी तरीकों की खोज।",priceIntro:"आपकी अगली वेबसाइट के लिए एक स्पष्ट शुरुआत।",priceLabel:"वेबसाइट विकास की शुरुआती कीमत ₹1,999",
+  workEyebrow:"03 / चुनिंदा काम",workHeadingOne:"वास्तविक काम।",workHeadingTwo:"उद्देश्य के साथ बनाया गया।",workIntro:"सीखने, संस्थानों और रोज़मर्रा के उपयोग के लिए तैयार विशिष्ट डिजिटल अनुभव।",amanGalleryLabel:"Aman TLM के स्क्रीनशॉट; और देखने के लिए क्षैतिज रूप से स्क्रॉल करें",amanHomeAlt:"फ़ोन पर Aman TLM का होमपेज",amanHomeCaption:"शिक्षण मंच",amanSolarAlt:"Aman TLM की इंटरैक्टिव सौरमंडल गतिविधि",amanSolarCaption:"इंटरैक्टिव सौरमंडल",amanPrismAlt:"Aman TLM की प्रिज़्म और प्रकाश से जुड़ी इंटरैक्टिव गतिविधि",amanPrismCaption:"प्रिज़्म विज्ञान गतिविधि",amanMeta:"शैक्षिक तकनीक · इंटरैक्टिव लर्निंग",amanDescription:"छात्रों और शिक्षकों के लिए डिजिटल शिक्षण सामग्री और गणित की गतिविधियों को एक साथ लाने वाला इंटरैक्टिव शिक्षण मंच।",amanTagOne:"इंटरैक्टिव गणित",amanTagTwo:"डिजिटल शिक्षण सामग्री",exploreProject:"प्रोजेक्ट देखें",
+  dietGalleryLabel:"DIET Meerut वेबसाइट के स्क्रीनशॉट; और देखने के लिए क्षैतिज रूप से स्क्रॉल करें",dietHomeAlt:"DIET Meerut वेबसाइट का होमपेज और संस्थान का भवन",dietHomeCaption:"संस्थान का होमपेज",dietMapAlt:"DIET Meerut का स्थान मानचित्र और Facebook पेज वाला हिस्सा",dietMapCaption:"स्थान और अपडेट",dietCourseAlt:"DIET Meerut के सेमेस्टर के सैद्धांतिक प्रश्नपत्रों का पेज",dietCourseCaption:"पाठ्यक्रम की जानकारी",dietTestAlt:"DIET Meerut का वस्तुनिष्ठ परीक्षा पेज",dietTestCaption:"वस्तुनिष्ठ परीक्षा",dietMeta:"संस्थागत · शैक्षिक वेबसाइट",dietDescription:"एक संस्थागत वेबसाइट, जो शैक्षिक जानकारी, संस्थान की गतिविधियों और घोषणाओं को स्पष्ट एवं सहज रूप में प्रस्तुत करती है।",dietTagOne:"संस्थान की जानकारी",dietTagTwo:"गतिविधियाँ और घोषणाएँ",
+  geoGalleryLabel:"Geo-Tag Camera ऐप के स्क्रीनशॉट",geoViewfinderAlt:"Geo-Tag Camera Android ऐप का कैमरा व्यूफ़ाइंडर",geoViewfinderCaption:"कैमरा दृश्य",geoCaptureAlt:"Geo-Tag Camera से ली गई तस्वीर, जिसमें स्थान की जानकारी दिखाई गई है",geoCaptureCaption:"स्थान-टैग वाली तस्वीर",geoMeta:"Android · मोबाइल ऐप",geoDescription:"स्थान-टैग वाली तस्वीरें लेने के लिए एक वास्तविक Android कैमरा ऐप।",geoTagOne:"Android ऐप",geoTagTwo:"स्थान-टैग फ़ोटोग्राफ़ी",downloadApk:"APK डाउनलोड करें",
+  processEyebrow:"04 / हमारा तरीका",processHeadingOne:"हर कदम पर",processHeadingTwo:"स्पष्टता।",processIntro:"एक सरल और सहयोगी प्रक्रिया, जो काम को केंद्रित, पारदर्शी और सही दिशा में आगे बढ़ाती है।",stepOneTitle:"समझें",stepOneBody:"आपके लक्ष्य, दर्शकों, सामग्री और प्राथमिकताओं को समझना।",stepTwoTitle:"डिज़ाइन करें",stepTwoBody:"आपकी ज़रूरतों के अनुसार संरचना और दृश्य दिशा तय करना।",stepThreeTitle:"बनाएँ",stepThreeBody:"हर डिवाइस पर अनुभव का निर्माण, समीक्षा और सुधार करना।",stepFourTitle:"सौंपें",stepFourBody:"ध्यानपूर्वक लॉन्च करना और ज़रूरत पड़ने पर आगे के सहयोग पर बात करना।",
+  faqEyebrow:"आम सवाल",faqHeadingOne:"स्पष्ट जवाब।",faqHeadingTwo:"कोई उलझन नहीं।",faqIntro:"बातचीत शुरू करने से पहले कुछ ज़रूरी बातें।",faqOneQuestion:"वेबसाइट विकास की शुरुआती कीमत क्या है?",faqOneAnswer:"वेबसाइट विकास ₹1,999 से शुरू होता है। उपयुक्त कार्य-सीमा पर बात करने के लिए अपनी आवश्यकताएँ साझा करें।",faqTwoQuestion:"क्या आप स्कूलों और शिक्षण संस्थानों के साथ काम करते हैं?",faqTwoAnswer:"हाँ। हमारी सेवाओं में स्कूलों, कॉलेजों और शिक्षण संस्थानों के लिए वेबसाइटें शामिल हैं।",faqThreeQuestion:"मैं प्रोजेक्ट के बारे में कैसे बात कर सकता/सकती हूँ?",faqThreeAnswer:"ईमेल या WhatsApp पर सीधे संपर्क करें। हम बातचीत से शुरुआत करेंगे।",
+  ctaEyebrow:"क्या आपके पास कोई सार्थक प्रोजेक्ट है?",ctaHeadingOne:"आइए, आपके अगले कदम को",ctaHeadingTwo:"यादगार बनाएँ।",ctaIntro:"आप क्या बना रहे हैं, हमें बताइए। हम बातचीत से शुरुआत करेंगे, आपकी ज़रूरत समझेंगे और सही रास्ता तलाशेंगे।",ctaButton:"बातचीत शुरू करें",
+  contactEyebrow:"05 / संपर्क करें",contactHeading:"संपर्क करें",contactIntro:"किसी भी पूछताछ या प्रोजेक्ट पर बातचीत के लिए ईमेल या WhatsApp से सीधे संपर्क करें।",emailLabel:"ईमेल:",phoneLabel:"फ़ोन / WhatsApp:",whatsappButton:"WhatsApp पर बात करें",whatsappMessage:"नमस्ते SAMANVAY, मुझे वेबसाइट प्रोजेक्ट पर चर्चा करनी है।",footerStudio:"डिजिटल स्टूडियो",footerTagline:"सोच-समझकर बनाया गया।",backToTop:"ऊपर जाएँ ↑"
+};
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+const englishText=new Map(Array.from(document.querySelectorAll('[data-i18n]'),el=>[el.dataset.i18n,el.textContent]));
+const englishAttributes=Array.from(document.querySelectorAll('[data-i18n-attr]'),el=>{const [attribute]=el.dataset.i18nAttr.split(':');return {el,attribute,value:el.getAttribute(attribute)}});
+const englishTitle=document.title,description=document.querySelector('meta[name="description"]');
+const englishDescription=description.content;
+const whatsappLink=document.querySelector('[data-whatsapp-link]');
+function updateMenuLabel(){const copy=document.documentElement.lang==='hi'?hindiText:null;const open=nav.classList.contains('open');menu.textContent=copy?(open?copy.menuClose:copy.menuOpen):(open?'Close':'Menu');menu.setAttribute('aria-label',copy?(open?copy.menuCloseLabel:copy.menuOpenLabel):(open?'Close navigation':'Open navigation'))}
+function setLanguage(language){
+  const selected=language==='hi'?'hi':'en';
+  document.documentElement.lang=selected;
+  document.title=selected==='hi'?hindiText.pageTitle:englishTitle;
+  description.content=selected==='hi'?hindiText.metaDescription:englishDescription;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(selected==='hi'){if(!Object.prototype.hasOwnProperty.call(hindiText,key))throw new Error('Missing Hindi translation: '+key);el.textContent=hindiText[key]}else{el.textContent=englishText.get(key)}});
+  englishAttributes.forEach(({el,attribute,value})=>{const key=el.dataset.i18nAttr.split(':')[1];if(selected==='hi'){if(!Object.prototype.hasOwnProperty.call(hindiText,key))throw new Error('Missing Hindi translation: '+key);el.setAttribute(attribute,hindiText[key])}else{el.setAttribute(attribute,value)}});
+  const message=selected==='hi'?hindiText.whatsappMessage:"Hello SAMANVAY, I'd like to discuss a website project.";
+  whatsappLink.href='https://wa.me/917906877707?text='+encodeURIComponent(message);
+  document.querySelectorAll('.language-choice').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.language===selected)));
+  updateMenuLabel();
+  localStorage.setItem('samanvay-language',selected);
+}
+document.querySelectorAll('.language-choice').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language)));
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));updateMenuLabel()});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');updateMenuLabel()}));
+const savedLanguage=localStorage.getItem('samanvay-language');
+setLanguage(savedLanguage==='hi'?'hi':'en');
 document.getElementById('year').textContent=new Date().getFullYear();
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
