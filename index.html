@@ -53,6 +53,29 @@ section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-conte
 .price-note{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,24px);padding:clamp(20px,2.5vw,28px);margin-top:22px;border:1px solid var(--line);background:linear-gradient(100deg,#171510,#0c0c0b)}
 .price-note p{margin:0;color:var(--muted);font-size:.86rem}
 .price-note strong{max-width:100%;color:var(--gold2);font:clamp(1.15rem,3.8vw,1.55rem)/1.3 Georgia,serif;overflow-wrap:break-word}
+.pricing{background:radial-gradient(ellipse at 50% 0,rgba(201,169,110,.06),transparent 48%),#090909}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);align-items:stretch}
+.pricing-card{min-width:0;display:flex;flex-direction:column;padding:clamp(24px,2.5vw,36px);border:1px solid var(--line);background:linear-gradient(155deg,#151411,#0c0c0b);transition:transform .28s,border-color .28s,box-shadow .28s}
+.pricing-card:hover{transform:translateY(-5px);border-color:rgba(201,169,110,.55);box-shadow:0 24px 70px rgba(0,0,0,.24)}
+.pricing-card--featured{border-color:rgba(201,169,110,.7);background:radial-gradient(ellipse at 90% 0,rgba(201,169,110,.12),transparent 46%),linear-gradient(155deg,#1b1914,#0c0c0b);box-shadow:0 16px 48px rgba(0,0,0,.22)}
+.pricing-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:26px;color:#80745d;font-size:.68rem;letter-spacing:.16em}
+.pricing-recommended{padding:5px 9px;border:1px solid rgba(201,169,110,.45);color:var(--gold2);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase}
+.pricing-card h3{margin:18px 0 8px;color:var(--white);font:clamp(1.8rem,2.5vw,2.35rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+.pricing-fit{min-height:3.2em;margin:0 0 24px;color:var(--muted);font-size:.88rem}
+.pricing-amount{display:flex;flex-direction:column;gap:3px;padding:18px 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pricing-amount span{color:var(--muted);font-size:.78rem}
+.pricing-amount strong{color:var(--gold2);font:clamp(2rem,3vw,2.8rem)/1.15 Georgia,serif;letter-spacing:-.04em}
+.pricing-features{display:grid;gap:12px;margin:22px 0 28px;padding:0;list-style:none}
+.pricing-features li{position:relative;padding-left:22px;color:#c5beb2;font-size:.84rem;line-height:1.55}
+.pricing-features li:before{content:"";position:absolute;left:1px;top:.62em;width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg)}
+.pricing-card .btn{width:100%;margin-top:auto}
+.pricing-information{margin-top:clamp(30px,4vw,48px);padding:clamp(24px,3vw,38px);border:1px solid var(--line);background:linear-gradient(115deg,#12110e,#0c0c0b)}
+.pricing-information h3,.pricing-faq h3{margin:10px 0 22px;font:clamp(1.55rem,2.6vw,2.1rem)/1.25 Georgia,"Times New Roman",serif}
+.pricing-info-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px;margin:0;padding:0;list-style:none}
+.pricing-info-list li{position:relative;padding-left:20px;color:var(--muted);font-size:.84rem}
+.pricing-info-list li:before{content:"—";position:absolute;left:0;color:var(--gold)}
+.pricing-faq{margin-top:clamp(36px,5vw,58px)}
+.pricing-faq h3{margin-bottom:20px}
 
 .process{background:#0d0d0c;border-block:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:28px 22px 10px 0;border-right:1px solid var(--line)}.step:not(:first-child){padding-left:22px}.step:last-child{border:0}.step .n{font:2.5rem Georgia;color:var(--gold)}.step h3{font-weight:500;font-size:1.05rem;margin:18px 0 8px}.step p{font-size:.84rem;color:var(--muted);margin:0}
 .faq{background:#0d0d0c;border-block:1px solid var(--line)}.faq-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.faq-item{min-width:0;border:1px solid var(--line);padding:clamp(18px,2vw,26px);background:linear-gradient(150deg,#151411,#0d0d0c)}.faq-item summary{position:relative;padding-right:28px;color:var(--white);font-size:clamp(.95rem,1.25vw,1.08rem);font-weight:500;line-height:1.5;cursor:pointer;list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:"+";position:absolute;right:0;top:0;color:var(--gold);font-size:1.2rem}.faq-item[open] summary:after{content:"−"}.faq-item p{margin:14px 0 0;color:var(--muted);font-size:.86rem}
@@ -66,9 +89,11 @@ section{padding:clamp(78px,7vw,112px) 0}.section-head{display:flex;justify-conte
 footer{border-top:1px solid var(--line);padding:28px 0;color:#8e877b;font-size:.75rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:var(--white);letter-spacing:.18em;font-weight:700}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
 html:lang(hi) body{font-family:"Nirmala UI","Noto Sans Devanagari",Inter,ui-sans-serif,system-ui,sans-serif;line-height:1.75}html:lang(hi) .serif,html:lang(hi) .hero h1 .hero-tagline-highlight,html:lang(hi) .price-note strong{font-family:"Nirmala UI","Noto Sans Devanagari",ui-sans-serif,system-ui,sans-serif;letter-spacing:0}html:lang(hi) .hero h1{font-size:clamp(2.35rem,8vw,7rem);line-height:1.28;letter-spacing:-.02em}html:lang(hi) .hero h1 .hero-tagline-highlight{font-style:normal}html:lang(hi) .section-head h2,html:lang(hi) .intro-copy h2,html:lang(hi) .cta h2{line-height:1.35;letter-spacing:0}html:lang(hi) .project-card h3{line-height:1.2;letter-spacing:0}html:lang(hi) .eyebrow{letter-spacing:.12em}html:lang(hi) .btn,html:lang(hi) .navcta{letter-spacing:.03em}
-@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card--aman{grid-column:1/-1;grid-template-columns:minmax(0,1fr)}.project-card--diet,.project-card--geo{grid-column:span 1}.project-preview--aman{min-height:clamp(300px,48vw,420px)}.navlinks{gap:12px}.faq-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+html:lang(hi) .pricing-card h3,html:lang(hi) .pricing-information h3,html:lang(hi) .pricing-faq h3{font-family:"Nirmala UI","Noto Sans Devanagari",ui-sans-serif,system-ui,sans-serif;line-height:1.4;letter-spacing:0}html:lang(hi) .pricing-recommended{letter-spacing:0}html:lang(hi) .pricing .section-head h2 i{font-style:normal}
+@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card--aman{grid-column:1/-1;grid-template-columns:minmax(0,1fr)}.project-card--diet,.project-card--geo{grid-column:span 1}.project-preview--aman{min-height:clamp(300px,48vw,420px)}.navlinks{gap:12px}.faq-list{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing-card--premium{grid-column:1/-1}}
 @media(max-width:800px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;max-width:100%;background:#0c0c0b;padding:22px 24px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.navlinks.open{display:flex}.navcta{display:none}.menu{display:block;flex:0 0 auto}.hero{min-height:630px}.hero:before{right:-160px}.hero:after{right:-100px}.intro-grid{grid-template-columns:minmax(0,1fr);gap:36px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:25px}.step:nth-child(2){border-right:0}.step:nth-child(3){padding-left:0}.section-head{display:block}.section-head p{margin-top:20px}}
 @media(max-width:620px){.work-grid{grid-template-columns:minmax(0,1fr)}.project-card--aman,.project-card--diet,.project-card--geo{grid-column:1}.project-preview--aman{min-height:0;padding:14px}.project-shots--aman{display:flex;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-color:rgba(201,169,110,.55) #11100d;scrollbar-width:thin;padding:6px 2px 12px}.project-shots--aman .project-shot{flex:0 0 clamp(164px,54vw,220px)}.project-preview--diet{min-height:0}.project-preview--geo{min-height:0}}
+@media(max-width:620px){.pricing-grid{grid-template-columns:minmax(0,1fr)}.pricing-card--premium{grid-column:auto}.pricing-fit{min-height:0}.pricing-info-list{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px;gap:7px}.brand{gap:8px;font-size:1rem;letter-spacing:.1em}.brandmark{width:27px;height:27px;flex-basis:27px}.language-switch{font-size:.64rem}.language-switch button{padding:5px 6px}.menu{padding:8px 9px}.navlinks{top:68px;padding:20px 17px}.hero h1{font-size:clamp(2.7rem,12vw,4.1rem)}.hero-foot{gap:13px;flex-wrap:wrap;margin-top:55px}.hero-inner{padding:75px 0}.hero p{font-size:.95rem}.hero-actions .btn{width:100%}section{padding:78px 0}.service-grid{grid-template-columns:minmax(0,1fr)}.service{min-height:200px}.steps,.faq-list{grid-template-columns:minmax(0,1fr)}.step,.step:not(:first-child){border-right:0;border-bottom:1px solid var(--line);padding:20px 0}.step:last-child{border:0}.footer-inner{align-items:flex-start;flex-direction:column}.manifesto{padding:28px}.manifesto blockquote{font-size:1.5rem}.price-note{align-items:flex-start;flex-direction:column;padding:22px}.price-note strong{font-size:clamp(1.1rem,5vw,1.45rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
 </style>
@@ -79,7 +104,7 @@ html:lang(hi) body{font-family:"Nirmala UI","Noto Sans Devanagari",Inter,ui-sans
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="SAMANVAY home" data-i18n-attr="aria-label:homeLabel"><span class="brandmark"><span>S</span></span>SAMANVAY</a>
     <nav class="navlinks" id="navlinks" aria-label="Main navigation" data-i18n-attr="aria-label:navLabel">
-      <a href="#about" data-i18n="navStudio">Studio</a><a href="#services" data-i18n="navServices">Services</a><a href="#work" data-i18n="navWork">Work</a><a href="#faq" data-i18n="navFaq">FAQ</a><a href="#contact" data-i18n="navContact">Contact</a>
+      <a href="#about" data-i18n="navStudio">Studio</a><a href="#services" data-i18n="navServices">Services</a><a href="#pricing" data-i18n="navPricing">Pricing</a><a href="#work" data-i18n="navWork">Work</a><a href="#faq" data-i18n="navFaq">FAQ</a><a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
     <div class="language-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:languageLabel">
       <button type="button" class="language-choice" data-language="en" aria-pressed="true">EN</button>
@@ -142,10 +167,98 @@ html:lang(hi) body{font-family:"Nirmala UI","Noto Sans Devanagari",Inter,ui-sans
     </div>
   </section>
 
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><div class="eyebrow" data-i18n="pricingEyebrow">03 / Pricing &amp; packages</div><h2 class="serif"><span data-i18n="pricingHeadingOne">A clear scope.</span><br><i class="gold" data-i18n="pricingHeadingTwo">A considered investment.</i></h2></div>
+        <p data-i18n="pricingIntro">Thoughtful starting packages for different stages of your digital presence. Every project is scoped around what you actually need.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card reveal">
+          <div class="pricing-card-top"><span>01 /</span></div>
+          <h3 data-i18n="basicTier">Basic</h3>
+          <p class="pricing-fit" data-i18n="basicFit">Suitable for small businesses, personal brands and individuals.</p>
+          <div class="pricing-amount"><span data-i18n="priceStartingAt">Starting at</span><strong>₹1,999</strong></div>
+          <ul class="pricing-features">
+            <li data-i18n="basicFeatureOne">Professional single-page website.</li>
+            <li data-i18n="basicFeatureTwo">Responsive, mobile-friendly design.</li>
+            <li data-i18n="basicFeatureThree">Basic contact information.</li>
+            <li data-i18n="basicFeatureFour">WhatsApp contact button.</li>
+            <li data-i18n="basicFeatureFive">Basic SEO setup.</li>
+            <li data-i18n="basicFeatureSix">Social media links.</li>
+            <li data-i18n="basicFeatureSeven">Free hosting on supported platforms.</li>
+            <li data-i18n="basicFeatureEight">Basic design customization.</li>
+          </ul>
+          <a class="btn" href="#contact"><span data-i18n="basicCta">Get Started</span> ↗</a>
+        </article>
+        <article class="pricing-card pricing-card--featured reveal">
+          <div class="pricing-card-top"><span>02 /</span><span class="pricing-recommended" data-i18n="recommendedBadge">Recommended</span></div>
+          <h3 data-i18n="professionalTier">Professional</h3>
+          <p class="pricing-fit" data-i18n="professionalFit">Suitable for businesses, schools, coaching institutes and professionals.</p>
+          <div class="pricing-amount"><span data-i18n="priceStartingAt">Starting at</span><strong>₹4,999</strong></div>
+          <ul class="pricing-features">
+            <li data-i18n="professionalFeatureOne">Multi-page professional website.</li>
+            <li data-i18n="professionalFeatureTwo">Up to 5 standard pages.</li>
+            <li data-i18n="professionalFeatureThree">Premium UI/UX design.</li>
+            <li data-i18n="professionalFeatureFour">Responsive desktop, tablet and mobile layouts.</li>
+            <li data-i18n="professionalFeatureFive">Contact and enquiry functionality.</li>
+            <li data-i18n="professionalFeatureSix">WhatsApp integration.</li>
+            <li data-i18n="professionalFeatureSeven">SEO-friendly structure.</li>
+            <li data-i18n="professionalFeatureEight">Image gallery or portfolio.</li>
+            <li data-i18n="professionalFeatureNine">Google Maps integration where required.</li>
+            <li data-i18n="professionalFeatureTen">Free hosting on supported platforms.</li>
+          </ul>
+          <a class="btn primary" href="#contact"><span data-i18n="professionalCta">Choose Professional</span> ↗</a>
+        </article>
+        <article class="pricing-card pricing-card--premium reveal">
+          <div class="pricing-card-top"><span>03 /</span></div>
+          <h3 data-i18n="premiumTier">Premium</h3>
+          <p class="pricing-fit" data-i18n="premiumFit">Suitable for institutions, established businesses and brands needing an advanced digital presence.</p>
+          <div class="pricing-amount"><span data-i18n="priceStartingAt">Starting at</span><strong>₹9,999</strong></div>
+          <ul class="pricing-features">
+            <li data-i18n="premiumFeatureOne">Custom multi-page website.</li>
+            <li data-i18n="premiumFeatureTwo">Up to 10 standard pages.</li>
+            <li data-i18n="premiumFeatureThree">Advanced UI/UX design.</li>
+            <li data-i18n="premiumFeatureFour">Premium animations and interactions.</li>
+            <li data-i18n="premiumFeatureFive">Advanced portfolio or project showcase.</li>
+            <li data-i18n="premiumFeatureSix">Custom forms and integrations.</li>
+            <li data-i18n="premiumFeatureSeven">Advanced SEO setup.</li>
+            <li data-i18n="premiumFeatureEight">Performance optimization.</li>
+            <li data-i18n="premiumFeatureNine">Enhanced branding and visual identity.</li>
+            <li data-i18n="premiumFeatureTen">Free hosting on supported platforms.</li>
+          </ul>
+          <a class="btn" href="#contact"><span data-i18n="premiumCta">Discuss Your Project</span> ↗</a>
+        </article>
+      </div>
+      <aside class="pricing-information reveal">
+        <div class="eyebrow" data-i18n="pricingInfoEyebrow">A few details to know</div>
+        <h3 data-i18n="pricingInfoTitle">Important Information</h3>
+        <ul class="pricing-info-list">
+          <li data-i18n="pricingInfoOne">Prices are starting prices and may vary according to project requirements.</li>
+          <li data-i18n="pricingInfoTwo">Final pricing will be confirmed after understanding the project scope.</li>
+          <li data-i18n="pricingInfoThree">Domain registration, paid hosting, premium plugins and third-party services are not included unless explicitly agreed.</li>
+          <li data-i18n="pricingInfoFour">Additional features and custom functionality may require separate charges.</li>
+          <li data-i18n="pricingInfoFive">Hosting availability depends on the selected platform and its current free-plan limitations.</li>
+        </ul>
+      </aside>
+      <div class="pricing-faq reveal">
+        <div class="eyebrow" data-i18n="pricingFaqEyebrow">Planning your project</div>
+        <h3 data-i18n="pricingFaqTitle">Pricing FAQ</h3>
+        <div class="faq-list">
+          <details class="faq-item"><summary data-i18n="pricingFaqOneQuestion">How long does website development take?</summary><p data-i18n="pricingFaqOneAnswer">Timing depends on the project scope, complexity and content readiness. We can discuss an estimate after understanding your requirements.</p></details>
+          <details class="faq-item"><summary data-i18n="pricingFaqTwoQuestion">Can I request custom features?</summary><p data-i18n="pricingFaqTwoAnswer">Yes. We can discuss custom features for your project; their scope and any additional charges are agreed separately.</p></details>
+          <details class="faq-item"><summary data-i18n="pricingFaqThreeQuestion">Do I need to purchase hosting?</summary><p data-i18n="pricingFaqThreeAnswer">Free hosting may be available on supported platforms, subject to their current plan limits. Domains and paid services are separate unless agreed.</p></details>
+          <details class="faq-item"><summary data-i18n="pricingFaqFourQuestion">Can my website be updated later?</summary><p data-i18n="pricingFaqFourAnswer">Yes. Post-launch updates can be discussed based on what needs to change and the scope of the work.</p></details>
+          <details class="faq-item"><summary data-i18n="pricingFaqFiveQuestion">How do I get started?</summary><p data-i18n="pricingFaqFiveAnswer">Reach out through the contact section by email or WhatsApp and tell us what you have in mind. We will start with a conversation.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="work">
     <div class="wrap">
       <div class="section-head reveal">
-        <div><div class="eyebrow" data-i18n="workEyebrow">03 / Selected work</div><h2 class="serif"><span data-i18n="workHeadingOne">Real work.</span><br><i class="gold" data-i18n="workHeadingTwo">Made with purpose.</i></h2></div>
+        <div><div class="eyebrow" data-i18n="workEyebrow">04 / Selected work</div><h2 class="serif"><span data-i18n="workHeadingOne">Real work.</span><br><i class="gold" data-i18n="workHeadingTwo">Made with purpose.</i></h2></div>
         <p data-i18n="workIntro">Distinctive digital experiences designed for learning, institutions and everyday life.</p>
       </div>
       <div class="work-grid">
@@ -231,7 +344,7 @@ html:lang(hi) body{font-family:"Nirmala UI","Noto Sans Devanagari",Inter,ui-sans
   <section class="process" id="process">
     <div class="wrap">
       <div class="section-head reveal">
-      <div><div class="eyebrow" data-i18n="processEyebrow">04 / How we work</div><h2 class="serif"><span data-i18n="processHeadingOne">Clarity at every</span><br><i class="gold" data-i18n="processHeadingTwo">step.</i></h2></div>
+      <div><div class="eyebrow" data-i18n="processEyebrow">05 / How we work</div><h2 class="serif"><span data-i18n="processHeadingOne">Clarity at every</span><br><i class="gold" data-i18n="processHeadingTwo">step.</i></h2></div>
       <p data-i18n="processIntro">A simple, collaborative process keeps projects focused, transparent and moving in the right direction.</p>
       </div>
       <div class="steps">
@@ -269,7 +382,7 @@ html:lang(hi) body{font-family:"Nirmala UI","Noto Sans Devanagari",Inter,ui-sans
   <section id="contact">
     <div class="wrap">
       <div class="contact-box reveal">
-        <div class="eyebrow" data-i18n="contactEyebrow">05 / Get in touch</div>
+        <div class="eyebrow" data-i18n="contactEyebrow">06 / Get in touch</div>
         <h2 data-i18n="contactHeading">Get in Touch</h2>
         <p class="contact-intro" data-i18n="contactIntro">For any enquiries or project discussions, feel free to reach out to us directly via email or WhatsApp.</p>
         <div class="contact-details">
@@ -293,18 +406,24 @@ const hindiText={
   pageTitle:"SAMANVAY — डिजिटल डिज़ाइन स्टूडियो",
   metaDescription:"SAMANVAY डिजिटल डिज़ाइन स्टूडियो — विचार जुड़े, दृष्टि साकार। संस्थानों और बढ़ते व्यवसायों के लिए प्रीमियम वेबसाइट डिज़ाइन और विकास।",
   homeLabel:"SAMANVAY होम",navLabel:"मुख्य नेविगेशन",languageLabel:"भाषा चुनें",menuOpenLabel:"नेविगेशन खोलें",menuCloseLabel:"नेविगेशन बंद करें",menuOpen:"मेन्यू",menuClose:"बंद करें",
-  navStudio:"स्टूडियो",navServices:"सेवाएँ",navWork:"काम",navFaq:"सवाल-जवाब",navContact:"संपर्क",navStartProject:"प्रोजेक्ट शुरू करें",
+  navStudio:"स्टूडियो",navServices:"सेवाएँ",navPricing:"मूल्य",navWork:"काम",navFaq:"सवाल-जवाब",navContact:"संपर्क",navStartProject:"प्रोजेक्ट शुरू करें",
   heroEyebrow:"SAMANVAY · डिजिटल डिज़ाइन स्टूडियो",heroTaglineOne:"विचार जुड़े,",heroTaglineTwo:"दृष्टि साकार।",heroIntro:"हम विचारपूर्ण डिज़ाइन और उद्देश्यपूर्ण तकनीक को जोड़कर संस्थानों और विकसित होते व्यवसायों के लिए स्पष्ट, सहज और सार्थक डिजिटल अनुभव बनाते हैं।",heroExplore:"हमारा काम देखें",heroTalk:"बात करें",heroPillarOne:"रणनीति-आधारित",heroPillarTwo:"डिज़ाइन-केंद्रित",heroPillarThree:"उद्देश्यपूर्ण निर्माण",
   aboutEyebrow:"01 / हमारा स्टूडियो",aboutHeadingOne:"अच्छा डिज़ाइन केवल सजावट नहीं।",aboutHeadingTwo:"यह दिशा देता है।",aboutParagraphOne:"SAMANVAY का अर्थ है विचारों को स्पष्टता और उद्देश्य के साथ जोड़ना। हमारा डिजिटल स्टूडियो उपयोगी, सुरुचिपूर्ण और सहज ऑनलाइन अनुभव बनाने पर केंद्रित है।",aboutParagraphTwo:"किसी स्कूल की पहली वेबसाइट से लेकर बढ़ते संगठन की डिजिटल पहचान तक, हमारा तरीका एक ही रहता है: पहले समझना, सोच-समझकर डिज़ाइन करना और लोगों के लिए निर्माण करना।",manifestoQuote:"“जब हर छोटी बात सही तालमेल में हो, तो अनुभव सहज लगता है।”",manifestoLabel:"SAMANVAY का सिद्धांत",
   servicesEyebrow:"02 / हमारी सेवाएँ",servicesHeadingOne:"सोच-समझकर डिज़ाइन।",servicesHeadingTwo:"उद्देश्य के साथ निर्माण।",servicesIntro:"उन संस्थानों और व्यवसायों के लिए केंद्रित डिजिटल सेवाएँ, जो अपनी ऑनलाइन पहचान को अधिक स्पष्ट और भरोसेमंद बनाना चाहते हैं।",
   serviceOneTitle:"वेबसाइट डिज़ाइन और विकास",serviceOneBody:"उत्तरदायी और सुघड़ वेबसाइटें, जिनसे लोग आपके संगठन को आसानी से खोजें, समझें और उस पर भरोसा करें।",serviceTwoTitle:"शिक्षा संस्थानों के लिए वेबसाइटें",serviceTwoBody:"स्कूलों, कॉलेजों और शिक्षण संस्थानों के लिए स्पष्ट सूचना-संरचना वाली उद्देश्यपूर्ण वेबसाइटें।",serviceThreeTitle:"ब्रांड और दृश्य पहचान",serviceThreeBody:"आपकी वेबसाइट, डिजिटल दस्तावेज़ों और संचार सामग्री में एक सुसंगत दृश्य भाषा।",serviceFourTitle:"वेबसाइट देखभाल और अपडेट",serviceFourBody:"लॉन्च के बाद वेबसाइट को अद्यतन, व्यवस्थित और उपयोगी बनाए रखने के लिए व्यावहारिक सहयोग।",serviceFiveTitle:"डिजिटल उत्पाद",serviceFiveBody:"वास्तविक उपयोगकर्ताओं की ज़रूरतों के अनुसार सरल और केंद्रित डिजिटल टूल व अनुभव।",serviceSixTitle:"AI और उभरती तकनीक",serviceSixBody:"रोज़मर्रा के कामों में स्वचालन और बुद्धिमान सुविधाओं के उपयोगी तरीकों की खोज।",priceIntro:"आपकी अगली वेबसाइट के लिए एक स्पष्ट शुरुआत।",priceLabel:"वेबसाइट विकास की शुरुआती कीमत ₹1,999",
-  workEyebrow:"03 / चुनिंदा काम",workHeadingOne:"वास्तविक काम।",workHeadingTwo:"उद्देश्य के साथ बनाया गया।",workIntro:"सीखने, संस्थानों और रोज़मर्रा के उपयोग के लिए तैयार विशिष्ट डिजिटल अनुभव।",amanGalleryLabel:"Aman TLM के स्क्रीनशॉट; और देखने के लिए क्षैतिज रूप से स्क्रॉल करें",amanHomeAlt:"फ़ोन पर Aman TLM का होमपेज",amanHomeCaption:"शिक्षण मंच",amanSolarAlt:"Aman TLM की इंटरैक्टिव सौरमंडल गतिविधि",amanSolarCaption:"इंटरैक्टिव सौरमंडल",amanPrismAlt:"Aman TLM की प्रिज़्म और प्रकाश से जुड़ी इंटरैक्टिव गतिविधि",amanPrismCaption:"प्रिज़्म विज्ञान गतिविधि",amanMeta:"शैक्षिक तकनीक · इंटरैक्टिव लर्निंग",amanDescription:"छात्रों और शिक्षकों के लिए डिजिटल शिक्षण सामग्री और गणित की गतिविधियों को एक साथ लाने वाला इंटरैक्टिव शिक्षण मंच।",amanTagOne:"इंटरैक्टिव गणित",amanTagTwo:"डिजिटल शिक्षण सामग्री",exploreProject:"प्रोजेक्ट देखें",
+  pricingEyebrow:"03 / मूल्य और पैकेज",pricingHeadingOne:"स्पष्ट दायरा।",pricingHeadingTwo:"सोच-समझकर निवेश।",pricingIntro:"आपकी डिजिटल उपस्थिति के अलग-अलग चरणों के लिए सोच-समझकर तैयार शुरुआती पैकेज। हर प्रोजेक्ट का दायरा आपकी वास्तविक ज़रूरतों के अनुसार तय होगा।",
+  basicTier:"बेसिक",basicFit:"छोटे व्यवसायों, व्यक्तिगत ब्रांडों और व्यक्तियों के लिए उपयुक्त।",basicFeatureOne:"एक पेज की पेशेवर वेबसाइट।",basicFeatureTwo:"मोबाइल के अनुकूल उत्तरदायी डिज़ाइन।",basicFeatureThree:"बुनियादी संपर्क जानकारी।",basicFeatureFour:"WhatsApp संपर्क बटन।",basicFeatureFive:"बुनियादी SEO सेटअप।",basicFeatureSix:"सोशल मीडिया लिंक।",basicFeatureSeven:"समर्थित प्लेटफ़ॉर्म पर मुफ़्त होस्टिंग।",basicFeatureEight:"डिज़ाइन का बुनियादी अनुकूलन।",basicCta:"शुरू करें",
+  professionalTier:"प्रोफेशनल",professionalFit:"व्यवसायों, स्कूलों, कोचिंग संस्थानों और पेशेवरों के लिए उपयुक्त।",recommendedBadge:"अनुशंसित",professionalFeatureOne:"कई पेजों वाली पेशेवर वेबसाइट।",professionalFeatureTwo:"अधिकतम 5 सामान्य पेज।",professionalFeatureThree:"प्रीमियम UI/UX डिज़ाइन।",professionalFeatureFour:"डेस्कटॉप, टैबलेट और मोबाइल के लिए उत्तरदायी लेआउट।",professionalFeatureFive:"संपर्क और पूछताछ की सुविधा।",professionalFeatureSix:"WhatsApp इंटीग्रेशन।",professionalFeatureSeven:"SEO के अनुकूल संरचना।",professionalFeatureEight:"इमेज गैलरी या पोर्टफोलियो।",professionalFeatureNine:"आवश्यकता के अनुसार Google Maps इंटीग्रेशन।",professionalFeatureTen:"समर्थित प्लेटफ़ॉर्म पर मुफ़्त होस्टिंग।",professionalCta:"प्रोफेशनल चुनें",
+  premiumTier:"प्रीमियम",premiumFit:"संस्थानों, स्थापित व्यवसायों और उन्नत डिजिटल उपस्थिति चाहने वाले ब्रांडों के लिए उपयुक्त।",premiumFeatureOne:"कस्टम बहु-पेज वेबसाइट।",premiumFeatureTwo:"अधिकतम 10 सामान्य पेज।",premiumFeatureThree:"उन्नत UI/UX डिज़ाइन।",premiumFeatureFour:"प्रीमियम एनिमेशन और इंटरैक्शन।",premiumFeatureFive:"उन्नत पोर्टफोलियो या प्रोजेक्ट शोकेस।",premiumFeatureSix:"कस्टम फ़ॉर्म और इंटीग्रेशन।",premiumFeatureSeven:"उन्नत SEO सेटअप।",premiumFeatureEight:"परफ़ॉर्मेंस ऑप्टिमाइज़ेशन।",premiumFeatureNine:"बेहतर ब्रांडिंग और दृश्य पहचान।",premiumFeatureTen:"समर्थित प्लेटफ़ॉर्म पर मुफ़्त होस्टिंग।",premiumCta:"अपने प्रोजेक्ट पर चर्चा करें",priceStartingAt:"शुरुआत",
+  pricingInfoEyebrow:"कुछ ज़रूरी बातें",pricingInfoTitle:"महत्वपूर्ण जानकारी",pricingInfoOne:"दिए गए मूल्य शुरुआती हैं और प्रोजेक्ट की ज़रूरतों के अनुसार बदल सकते हैं।",pricingInfoTwo:"प्रोजेक्ट का दायरा समझने के बाद अंतिम मूल्य की पुष्टि की जाएगी।",pricingInfoThree:"डोमेन रजिस्ट्रेशन, पेड होस्टिंग, प्रीमियम प्लगइन और तीसरे पक्ष की सेवाएँ स्पष्ट सहमति के बिना शामिल नहीं हैं।",pricingInfoFour:"अतिरिक्त सुविधाओं और कस्टम कार्यक्षमता के लिए अलग शुल्क लग सकता है।",pricingInfoFive:"होस्टिंग की उपलब्धता चुने गए प्लेटफ़ॉर्म और उसकी मौजूदा मुफ़्त योजना की सीमाओं पर निर्भर करती है।",
+  pricingFaqEyebrow:"अपने प्रोजेक्ट की योजना",pricingFaqTitle:"मूल्य संबंधी सवाल",pricingFaqOneQuestion:"वेबसाइट बनाने में कितना समय लगता है?",pricingFaqOneAnswer:"समय परियोजना के दायरे, जटिलता और सामग्री की तैयारी पर निर्भर करता है। आपकी ज़रूरतें समझने के बाद हम अनुमान पर चर्चा कर सकते हैं।",pricingFaqTwoQuestion:"क्या मैं कस्टम सुविधाएँ माँग सकता/सकती हूँ?",pricingFaqTwoAnswer:"हाँ। प्रोजेक्ट के लिए कस्टम सुविधाओं पर चर्चा की जा सकती है; उनका दायरा और कोई अतिरिक्त शुल्क अलग से तय होगा।",pricingFaqThreeQuestion:"क्या मुझे होस्टिंग खरीदनी होगी?",pricingFaqThreeAnswer:"समर्थित प्लेटफ़ॉर्म पर उनकी मौजूदा योजना की सीमाओं के अधीन मुफ़्त होस्टिंग उपलब्ध हो सकती है। डोमेन और पेड सेवाएँ सहमति न होने पर अलग रहेंगी।",pricingFaqFourQuestion:"क्या वेबसाइट को बाद में अपडेट किया जा सकता है?",pricingFaqFourAnswer:"हाँ। लॉन्च के बाद आवश्यक बदलाव और उनके दायरे के अनुसार अपडेट पर चर्चा की जा सकती है।",pricingFaqFiveQuestion:"शुरुआत कैसे करूँ?",pricingFaqFiveAnswer:"संपर्क अनुभाग से ईमेल या WhatsApp पर हमें बताइए कि आप क्या बनाना चाहते हैं। हम बातचीत से शुरुआत करेंगे।",
+  workEyebrow:"04 / चुनिंदा काम",workHeadingOne:"वास्तविक काम।",workHeadingTwo:"उद्देश्य के साथ बनाया गया।",workIntro:"सीखने, संस्थानों और रोज़मर्रा के उपयोग के लिए तैयार विशिष्ट डिजिटल अनुभव।",amanGalleryLabel:"Aman TLM के स्क्रीनशॉट; और देखने के लिए क्षैतिज रूप से स्क्रॉल करें",amanHomeAlt:"फ़ोन पर Aman TLM का होमपेज",amanHomeCaption:"शिक्षण मंच",amanSolarAlt:"Aman TLM की इंटरैक्टिव सौरमंडल गतिविधि",amanSolarCaption:"इंटरैक्टिव सौरमंडल",amanPrismAlt:"Aman TLM की प्रिज़्म और प्रकाश से जुड़ी इंटरैक्टिव गतिविधि",amanPrismCaption:"प्रिज़्म विज्ञान गतिविधि",amanMeta:"शैक्षिक तकनीक · इंटरैक्टिव लर्निंग",amanDescription:"छात्रों और शिक्षकों के लिए डिजिटल शिक्षण सामग्री और गणित की गतिविधियों को एक साथ लाने वाला इंटरैक्टिव शिक्षण मंच।",amanTagOne:"इंटरैक्टिव गणित",amanTagTwo:"डिजिटल शिक्षण सामग्री",exploreProject:"प्रोजेक्ट देखें",
   dietGalleryLabel:"DIET Meerut वेबसाइट के स्क्रीनशॉट; और देखने के लिए क्षैतिज रूप से स्क्रॉल करें",dietHomeAlt:"DIET Meerut वेबसाइट का होमपेज और संस्थान का भवन",dietHomeCaption:"संस्थान का होमपेज",dietMapAlt:"DIET Meerut का स्थान मानचित्र और Facebook पेज वाला हिस्सा",dietMapCaption:"स्थान और अपडेट",dietCourseAlt:"DIET Meerut के सेमेस्टर के सैद्धांतिक प्रश्नपत्रों का पेज",dietCourseCaption:"पाठ्यक्रम की जानकारी",dietTestAlt:"DIET Meerut का वस्तुनिष्ठ परीक्षा पेज",dietTestCaption:"वस्तुनिष्ठ परीक्षा",dietMeta:"संस्थागत · शैक्षिक वेबसाइट",dietDescription:"एक संस्थागत वेबसाइट, जो शैक्षिक जानकारी, संस्थान की गतिविधियों और घोषणाओं को स्पष्ट एवं सहज रूप में प्रस्तुत करती है।",dietTagOne:"संस्थान की जानकारी",dietTagTwo:"गतिविधियाँ और घोषणाएँ",
   geoGalleryLabel:"Geo-Tag Camera ऐप के स्क्रीनशॉट",geoViewfinderAlt:"Geo-Tag Camera Android ऐप का कैमरा व्यूफ़ाइंडर",geoViewfinderCaption:"कैमरा दृश्य",geoCaptureAlt:"Geo-Tag Camera से ली गई तस्वीर, जिसमें स्थान की जानकारी दिखाई गई है",geoCaptureCaption:"स्थान-टैग वाली तस्वीर",geoMeta:"Android · मोबाइल ऐप",geoDescription:"स्थान-टैग वाली तस्वीरें लेने के लिए एक वास्तविक Android कैमरा ऐप।",geoTagOne:"Android ऐप",geoTagTwo:"स्थान-टैग फ़ोटोग्राफ़ी",downloadApk:"APK डाउनलोड करें",
-  processEyebrow:"04 / हमारा तरीका",processHeadingOne:"हर कदम पर",processHeadingTwo:"स्पष्टता।",processIntro:"एक सरल और सहयोगी प्रक्रिया, जो काम को केंद्रित, पारदर्शी और सही दिशा में आगे बढ़ाती है।",stepOneTitle:"समझें",stepOneBody:"आपके लक्ष्य, दर्शकों, सामग्री और प्राथमिकताओं को समझना।",stepTwoTitle:"डिज़ाइन करें",stepTwoBody:"आपकी ज़रूरतों के अनुसार संरचना और दृश्य दिशा तय करना।",stepThreeTitle:"बनाएँ",stepThreeBody:"हर डिवाइस पर अनुभव का निर्माण, समीक्षा और सुधार करना।",stepFourTitle:"सौंपें",stepFourBody:"ध्यानपूर्वक लॉन्च करना और ज़रूरत पड़ने पर आगे के सहयोग पर बात करना।",
+  processEyebrow:"05 / हमारा तरीका",processHeadingOne:"हर कदम पर",processHeadingTwo:"स्पष्टता।",processIntro:"एक सरल और सहयोगी प्रक्रिया, जो काम को केंद्रित, पारदर्शी और सही दिशा में आगे बढ़ाती है।",stepOneTitle:"समझें",stepOneBody:"आपके लक्ष्य, दर्शकों, सामग्री और प्राथमिकताओं को समझना।",stepTwoTitle:"डिज़ाइन करें",stepTwoBody:"आपकी ज़रूरतों के अनुसार संरचना और दृश्य दिशा तय करना।",stepThreeTitle:"बनाएँ",stepThreeBody:"हर डिवाइस पर अनुभव का निर्माण, समीक्षा और सुधार करना।",stepFourTitle:"सौंपें",stepFourBody:"ध्यानपूर्वक लॉन्च करना और ज़रूरत पड़ने पर आगे के सहयोग पर बात करना।",
   faqEyebrow:"आम सवाल",faqHeadingOne:"स्पष्ट जवाब।",faqHeadingTwo:"कोई उलझन नहीं।",faqIntro:"बातचीत शुरू करने से पहले कुछ ज़रूरी बातें।",faqOneQuestion:"वेबसाइट विकास की शुरुआती कीमत क्या है?",faqOneAnswer:"वेबसाइट विकास ₹1,999 से शुरू होता है। उपयुक्त कार्य-सीमा पर बात करने के लिए अपनी आवश्यकताएँ साझा करें।",faqTwoQuestion:"क्या आप स्कूलों और शिक्षण संस्थानों के साथ काम करते हैं?",faqTwoAnswer:"हाँ। हमारी सेवाओं में स्कूलों, कॉलेजों और शिक्षण संस्थानों के लिए वेबसाइटें शामिल हैं।",faqThreeQuestion:"मैं प्रोजेक्ट के बारे में कैसे बात कर सकता/सकती हूँ?",faqThreeAnswer:"ईमेल या WhatsApp पर सीधे संपर्क करें। हम बातचीत से शुरुआत करेंगे।",
   ctaEyebrow:"क्या आपके पास कोई सार्थक प्रोजेक्ट है?",ctaHeadingOne:"आइए, आपके अगले कदम को",ctaHeadingTwo:"यादगार बनाएँ।",ctaIntro:"आप क्या बना रहे हैं, हमें बताइए। हम बातचीत से शुरुआत करेंगे, आपकी ज़रूरत समझेंगे और सही रास्ता तलाशेंगे।",ctaButton:"बातचीत शुरू करें",
-  contactEyebrow:"05 / संपर्क करें",contactHeading:"संपर्क करें",contactIntro:"किसी भी पूछताछ या प्रोजेक्ट पर बातचीत के लिए ईमेल या WhatsApp से सीधे संपर्क करें।",emailLabel:"ईमेल:",phoneLabel:"फ़ोन / WhatsApp:",whatsappButton:"WhatsApp पर बात करें",whatsappMessage:"नमस्ते SAMANVAY, मुझे वेबसाइट प्रोजेक्ट पर चर्चा करनी है।",footerStudio:"डिजिटल स्टूडियो",footerTagline:"सोच-समझकर बनाया गया।",backToTop:"ऊपर जाएँ ↑"
+  contactEyebrow:"06 / संपर्क करें",contactHeading:"संपर्क करें",contactIntro:"किसी भी पूछताछ या प्रोजेक्ट पर बातचीत के लिए ईमेल या WhatsApp से सीधे संपर्क करें।",emailLabel:"ईमेल:",phoneLabel:"फ़ोन / WhatsApp:",whatsappButton:"WhatsApp पर बात करें",whatsappMessage:"नमस्ते SAMANVAY, मुझे वेबसाइट प्रोजेक्ट पर चर्चा करनी है।",footerStudio:"डिजिटल स्टूडियो",footerTagline:"सोच-समझकर बनाया गया।",backToTop:"ऊपर जाएँ ↑"
 };
 const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
 const englishText=new Map(Array.from(document.querySelectorAll('[data-i18n]'),el=>[el.dataset.i18n,el.textContent]));
