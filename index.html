@@ -329,8 +329,7 @@ function setLanguage(language){
 document.querySelectorAll('.language-choice').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language)));
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));updateMenuLabel()});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');updateMenuLabel()}));
-const savedLanguage=localStorage.getItem('samanvay-language');
-setLanguage(savedLanguage==='hi'?'hi':'en');
+setLanguage('en');
 document.getElementById('year').textContent=new Date().getFullYear();
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
